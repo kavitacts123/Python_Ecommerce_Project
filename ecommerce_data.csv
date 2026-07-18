@@ -1,0 +1,1001 @@
+﻿Order_ID,Order_Date,Customer_Name,Gender,Age,City,State,Region,Category,Sub_Category,Product_Name,Quantity,Unit_Price,Discount_%,Sales,Profit,Payment_Mode,Shipping_Mode,Order_Status
+ORD1002,2025-03-23,Customer_1,Female,20,Bengaluru,Karnataka,South,Furniture,Sofa,3-Seater Sofa,3,13524,0,40572,5462,COD,Express,Delivered
+ORD1003,2025-06-17,Customer_2,Female,42,Bengaluru,Karnataka,South,Furniture,Chair,Office Chair,1,344,10,310,64,Debit Card,Same Day,Returned
+ORD1004,2025-03-20,Customer_3,Female,46,Mumbai,Maharashtra,West,Electronics,Mobile,Samsung Galaxy,2,28038,15,47665,6699,Net Banking,Standard,Returned
+ORD1005,2025-03-18,Customer_4,Female,19,Chandigarh,Chandigarh,North,Furniture,Sofa,3-Seater Sofa,1,46985,10,42287,10980,Net Banking,Express,Shipped
+ORD1006,2025-06-24,Customer_5,Female,54,Bengaluru,Karnataka,South,Electronics,Headphones,Boat Rockerz,3,27096,0,81288,9701,Net Banking,Same Day,Cancelled
+ORD1007,2025-04-02,Customer_6,Male,36,Kolkata,West Bengal,East,Electronics,Headphones,Boat Rockerz,3,41050,5,116993,13306,Net Banking,Express,Returned
+ORD1008,2025-09-30,Customer_7,Male,51,Chandigarh,Chandigarh,North,Furniture,Sofa,3-Seater Sofa,3,21406,10,57796,9449,Debit Card,Express,Cancelled
+ORD1009,2025-11-07,Customer_8,Female,33,Chandigarh,Chandigarh,North,Clothing,Women,Kurti,5,40475,20,161900,21527,COD,Express,Shipped
+ORD1010,2025-02-10,Customer_9,Male,28,Mohali,Punjab,North,Electronics,Laptop,Dell Inspiron,1,40241,20,32193,6368,Credit Card,Express,Cancelled
+ORD1011,2025-11-15,Customer_10,Male,34,Chandigarh,Chandigarh,North,Furniture,Chair,Office Chair,1,8499,5,8074,755,Credit Card,Same Day,Returned
+ORD1012,2025-09-19,Customer_11,Male,43,Delhi,Delhi,North,Clothing,Men,T-Shirt,3,49312,5,140539,34490,Credit Card,Standard,Cancelled
+ORD1013,2025-11-28,Customer_12,Female,20,Delhi,Delhi,North,Furniture,Sofa,3-Seater Sofa,2,44428,0,88856,16565,Debit Card,Same Day,Shipped
+ORD1014,2025-08-23,Customer_13,Female,25,Delhi,Delhi,North,Clothing,Men,T-Shirt,2,33561,0,67122,15097,Debit Card,Standard,Cancelled
+ORD1015,2025-02-27,Customer_14,Male,18,Chandigarh,Chandigarh,North,Furniture,Sofa,3-Seater Sofa,1,14313,0,14313,2571,Net Banking,Express,Cancelled
+ORD1016,2025-01-01,Customer_15,Male,23,Kolkata,West Bengal,East,Electronics,Mobile,Samsung Galaxy,3,2994,15,7635,1546,COD,Standard,Shipped
+ORD1017,2025-02-04,Customer_16,Male,40,Mumbai,Maharashtra,West,Clothing,Women,Kurti,1,32022,15,27219,4255,Credit Card,Same Day,Shipped
+ORD1018,2025-12-03,Customer_17,Male,29,Delhi,Delhi,North,Furniture,Table,Study Table,3,42157,20,101177,16701,Net Banking,Same Day,Shipped
+ORD1019,2025-11-16,Customer_18,Male,24,Bengaluru,Karnataka,South,Furniture,Table,Study Table,4,5286,5,20087,5054,COD,Standard,Returned
+ORD1020,2025-02-27,Customer_19,Male,23,Mohali,Punjab,North,Clothing,Kids,Jacket,3,29356,15,74858,10070,UPI,Standard,Cancelled
+ORD1021,2025-05-20,Customer_20,Male,50,Mumbai,Maharashtra,West,Clothing,Kids,Jacket,3,17185,5,48977,13683,COD,Standard,Returned
+ORD1022,2025-09-06,Customer_21,Female,23,Mohali,Punjab,North,Clothing,Men,T-Shirt,3,43682,5,124494,27973,Credit Card,Express,Delivered
+ORD1023,2025-08-26,Customer_22,Male,55,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,2,16018,5,30434,7080,Debit Card,Express,Delivered
+ORD1024,2025-02-03,Customer_23,Female,27,Chandigarh,Chandigarh,North,Furniture,Sofa,3-Seater Sofa,1,34592,5,32862,7547,Debit Card,Express,Shipped
+ORD1025,2025-10-16,Customer_24,Male,49,Mumbai,Maharashtra,West,Furniture,Table,Study Table,1,12793,20,10234,2032,Credit Card,Standard,Shipped
+ORD1026,2025-09-07,Customer_25,Male,43,Mohali,Punjab,North,Electronics,Mobile,Samsung Galaxy,2,9052,10,16294,2078,COD,Standard,Shipped
+ORD1027,2025-01-31,Customer_26,Female,46,Kolkata,West Bengal,East,Electronics,Mobile,Samsung Galaxy,2,33524,5,63696,16768,Net Banking,Standard,Cancelled
+ORD1028,2025-03-05,Customer_27,Male,48,Chandigarh,Chandigarh,North,Clothing,Women,Kurti,4,38214,0,152856,29583,Net Banking,Express,Returned
+ORD1029,2025-09-21,Customer_28,Male,34,Mohali,Punjab,North,Clothing,Kids,Jacket,3,35021,15,89304,21725,Net Banking,Standard,Shipped
+ORD1030,2025-08-08,Customer_29,Male,52,Delhi,Delhi,North,Furniture,Table,Study Table,3,47869,10,129246,26761,COD,Standard,Shipped
+ORD1031,2025-09-23,Customer_30,Male,51,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,4,20333,20,65066,14073,Net Banking,Express,Returned
+ORD1032,2025-09-24,Customer_31,Female,27,Delhi,Delhi,North,Furniture,Table,Study Table,1,48930,15,41591,7797,Net Banking,Standard,Returned
+ORD1033,2025-06-10,Customer_32,Male,58,Bengaluru,Karnataka,South,Electronics,Mobile,Samsung Galaxy,4,27713,10,99767,16229,UPI,Express,Returned
+ORD1034,2025-08-12,Customer_33,Male,55,Mumbai,Maharashtra,West,Electronics,Mobile,Samsung Galaxy,4,31387,20,100438,9665,Credit Card,Express,Returned
+ORD1035,2025-01-30,Customer_34,Female,24,Mumbai,Maharashtra,West,Electronics,Mobile,Samsung Galaxy,3,15777,5,44964,4704,Debit Card,Express,Returned
+ORD1036,2025-05-07,Customer_35,Female,28,Chandigarh,Chandigarh,North,Furniture,Sofa,3-Seater Sofa,4,5526,20,17683,4674,COD,Same Day,Shipped
+ORD1037,2025-03-07,Customer_36,Male,22,Delhi,Delhi,North,Clothing,Kids,Jacket,3,13839,15,35289,9346,Debit Card,Same Day,Delivered
+ORD1038,2025-09-14,Customer_37,Male,19,Chandigarh,Chandigarh,North,Clothing,Women,Kurti,3,29483,20,70759,13508,UPI,Standard,Returned
+ORD1039,2025-07-19,Customer_38,Female,40,Chandigarh,Chandigarh,North,Electronics,Mobile,Samsung Galaxy,4,20446,5,77695,16294,Debit Card,Express,Cancelled
+ORD1040,2025-04-09,Customer_39,Male,28,Mumbai,Maharashtra,West,Furniture,Sofa,3-Seater Sofa,3,12364,0,37092,7101,COD,Same Day,Delivered
+ORD1041,2025-10-27,Customer_40,Male,53,Bengaluru,Karnataka,South,Furniture,Table,Study Table,2,12515,20,20024,3209,Credit Card,Express,Delivered
+ORD1042,2025-11-01,Customer_41,Female,50,Mumbai,Maharashtra,West,Clothing,Women,Kurti,2,20735,15,35250,2932,UPI,Same Day,Cancelled
+ORD1043,2025-02-04,Customer_42,Female,51,Kolkata,West Bengal,East,Electronics,Laptop,Dell Inspiron,5,37008,10,166536,37612,Debit Card,Express,Cancelled
+ORD1044,2025-08-21,Customer_43,Female,31,Delhi,Delhi,North,Clothing,Kids,Jacket,4,13617,15,46298,10946,Credit Card,Same Day,Delivered
+ORD1045,2025-03-14,Customer_44,Female,31,Delhi,Delhi,North,Clothing,Women,Kurti,1,20297,0,20297,5061,UPI,Express,Delivered
+ORD1046,2025-07-27,Customer_45,Male,44,Mumbai,Maharashtra,West,Electronics,Mobile,Samsung Galaxy,3,26958,5,76830,16426,Credit Card,Same Day,Delivered
+ORD1047,2025-03-12,Customer_46,Female,18,Mumbai,Maharashtra,West,Furniture,Chair,Office Chair,4,37752,0,151008,18521,Debit Card,Express,Returned
+ORD1048,2025-02-18,Customer_47,Male,46,Delhi,Delhi,North,Furniture,Table,Study Table,5,9624,20,38496,8582,Net Banking,Express,Returned
+ORD1049,2025-12-25,Customer_48,Male,19,Chandigarh,Chandigarh,North,Clothing,Women,Kurti,1,18181,5,17272,4137,Credit Card,Standard,Shipped
+ORD1050,2025-08-15,Customer_49,Female,22,Mohali,Punjab,North,Electronics,Laptop,Dell Inspiron,3,49669,15,126656,35381,Credit Card,Express,Shipped
+ORD1051,2025-09-17,Customer_50,Female,45,Kolkata,West Bengal,East,Clothing,Men,T-Shirt,4,38453,10,138431,22738,Debit Card,Same Day,Cancelled
+ORD1052,2025-06-04,Customer_51,Female,54,Kolkata,West Bengal,East,Electronics,Mobile,Samsung Galaxy,5,33425,5,158769,27336,Net Banking,Same Day,Shipped
+ORD1053,2025-05-02,Customer_52,Female,38,Delhi,Delhi,North,Electronics,Headphones,Boat Rockerz,2,8885,10,15993,3620,Credit Card,Express,Returned
+ORD1054,2025-04-23,Customer_53,Male,34,Chandigarh,Chandigarh,North,Clothing,Women,Kurti,4,20409,20,65309,17046,UPI,Standard,Delivered
+ORD1055,2025-08-22,Customer_54,Female,18,Kolkata,West Bengal,East,Furniture,Table,Study Table,5,13055,5,62011,6834,UPI,Same Day,Delivered
+ORD1056,2025-11-19,Customer_55,Female,44,Bengaluru,Karnataka,South,Electronics,Mobile,Samsung Galaxy,3,13721,20,32930,8390,Net Banking,Standard,Shipped
+ORD1057,2025-06-13,Customer_56,Female,43,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,3,19416,0,58248,11209,COD,Same Day,Cancelled
+ORD1058,2025-12-28,Customer_57,Male,30,Kolkata,West Bengal,East,Clothing,Men,T-Shirt,2,3108,0,6216,1456,UPI,Express,Delivered
+ORD1059,2025-07-16,Customer_58,Female,29,Chandigarh,Chandigarh,North,Clothing,Kids,Jacket,1,37947,5,36050,4220,Net Banking,Express,Delivered
+ORD1060,2025-02-10,Customer_59,Male,30,Mohali,Punjab,North,Furniture,Sofa,3-Seater Sofa,3,18881,10,50979,14033,UPI,Express,Shipped
+ORD1061,2025-03-28,Customer_60,Female,57,Mohali,Punjab,North,Electronics,Headphones,Boat Rockerz,2,44055,15,74894,11820,Debit Card,Standard,Cancelled
+ORD1062,2025-04-15,Customer_61,Female,52,Kolkata,West Bengal,East,Electronics,Laptop,Dell Inspiron,5,7726,0,38630,4723,COD,Same Day,Shipped
+ORD1063,2025-10-04,Customer_62,Female,19,Mumbai,Maharashtra,West,Furniture,Chair,Office Chair,1,20531,20,16425,1895,Net Banking,Standard,Cancelled
+ORD1064,2025-07-24,Customer_63,Male,29,Mumbai,Maharashtra,West,Electronics,Mobile,Samsung Galaxy,5,35342,20,141368,27865,Debit Card,Express,Cancelled
+ORD1065,2025-03-09,Customer_64,Female,35,Chandigarh,Chandigarh,North,Electronics,Mobile,Samsung Galaxy,3,22252,15,56743,15323,UPI,Same Day,Cancelled
+ORD1066,2025-04-28,Customer_65,Female,19,Mohali,Punjab,North,Clothing,Women,Kurti,4,12455,20,39856,7080,Net Banking,Express,Shipped
+ORD1067,2025-07-30,Customer_66,Female,39,Bengaluru,Karnataka,South,Furniture,Sofa,3-Seater Sofa,1,17180,15,14603,3194,Credit Card,Express,Delivered
+ORD1068,2025-07-28,Customer_67,Male,29,Chandigarh,Chandigarh,North,Furniture,Chair,Office Chair,4,5679,10,20444,3796,COD,Express,Shipped
+ORD1069,2025-04-24,Customer_68,Male,43,Mumbai,Maharashtra,West,Furniture,Chair,Office Chair,4,6625,0,26500,5366,UPI,Express,Cancelled
+ORD1070,2025-03-25,Customer_69,Male,55,Chandigarh,Chandigarh,North,Clothing,Kids,Jacket,2,26451,15,44967,4479,Net Banking,Standard,Returned
+ORD1071,2025-10-15,Customer_70,Male,33,Delhi,Delhi,North,Clothing,Kids,Jacket,3,11846,15,30207,5982,Net Banking,Express,Shipped
+ORD1072,2025-04-14,Customer_71,Female,52,Mohali,Punjab,North,Clothing,Men,T-Shirt,1,21363,10,19227,2564,Debit Card,Same Day,Delivered
+ORD1073,2025-05-05,Customer_72,Male,48,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,3,10370,15,26444,6869,COD,Express,Delivered
+ORD1074,2025-03-19,Customer_73,Female,47,Mohali,Punjab,North,Clothing,Women,Kurti,1,26100,5,24795,6873,Debit Card,Same Day,Delivered
+ORD1075,2025-05-15,Customer_74,Female,41,Delhi,Delhi,North,Clothing,Men,T-Shirt,3,47612,15,121411,23561,Net Banking,Express,Cancelled
+ORD1076,2025-10-24,Customer_75,Male,57,Bengaluru,Karnataka,South,Electronics,Mobile,Samsung Galaxy,4,680,0,2720,405,Net Banking,Standard,Delivered
+ORD1077,2025-08-22,Customer_76,Female,48,Mumbai,Maharashtra,West,Furniture,Table,Study Table,1,19284,5,18320,5015,Debit Card,Same Day,Shipped
+ORD1078,2025-08-31,Customer_77,Female,22,Chandigarh,Chandigarh,North,Electronics,Laptop,Dell Inspiron,1,40915,5,38869,5310,Net Banking,Standard,Delivered
+ORD1079,2025-08-01,Customer_78,Male,23,Chandigarh,Chandigarh,North,Clothing,Men,T-Shirt,3,12963,10,35000,3583,UPI,Standard,Cancelled
+ORD1080,2025-03-11,Customer_79,Male,59,Delhi,Delhi,North,Clothing,Women,Kurti,3,29499,5,84072,17508,Debit Card,Standard,Cancelled
+ORD1081,2025-02-02,Customer_80,Female,39,Mumbai,Maharashtra,West,Furniture,Chair,Office Chair,3,41668,15,106253,8812,UPI,Express,Shipped
+ORD1082,2025-03-29,Customer_81,Female,44,Delhi,Delhi,North,Clothing,Women,Kurti,2,37983,5,72168,6934,Credit Card,Express,Delivered
+ORD1083,2025-10-27,Customer_82,Female,25,Bengaluru,Karnataka,South,Electronics,Headphones,Boat Rockerz,3,38196,10,103129,9677,Net Banking,Standard,Returned
+ORD1084,2025-03-24,Customer_83,Female,33,Bengaluru,Karnataka,South,Clothing,Kids,Jacket,4,44630,0,178520,39451,Net Banking,Standard,Returned
+ORD1085,2025-04-10,Customer_84,Female,35,Kolkata,West Bengal,East,Furniture,Sofa,3-Seater Sofa,1,49934,20,39947,9649,COD,Same Day,Delivered
+ORD1086,2025-12-30,Customer_85,Female,29,Mumbai,Maharashtra,West,Furniture,Chair,Office Chair,2,12787,20,20459,5429,UPI,Express,Shipped
+ORD1087,2025-11-21,Customer_86,Male,57,Bengaluru,Karnataka,South,Clothing,Men,T-Shirt,4,41538,15,141229,13625,Debit Card,Standard,Cancelled
+ORD1088,2025-08-28,Customer_87,Male,34,Bengaluru,Karnataka,South,Furniture,Sofa,3-Seater Sofa,5,13321,20,53284,8818,Debit Card,Same Day,Delivered
+ORD1089,2025-07-27,Customer_88,Female,34,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,1,38563,5,36635,9082,Credit Card,Standard,Delivered
+ORD1090,2025-02-22,Customer_89,Female,20,Mohali,Punjab,North,Electronics,Mobile,Samsung Galaxy,1,23484,0,23484,5946,UPI,Express,Delivered
+ORD1091,2025-05-21,Customer_90,Female,42,Delhi,Delhi,North,Clothing,Men,T-Shirt,4,19413,15,66004,17560,Debit Card,Standard,Shipped
+ORD1092,2025-07-02,Customer_91,Male,48,Chandigarh,Chandigarh,North,Electronics,Headphones,Boat Rockerz,4,17984,5,68339,18153,Debit Card,Standard,Cancelled
+ORD1093,2025-08-26,Customer_92,Male,21,Chandigarh,Chandigarh,North,Furniture,Sofa,3-Seater Sofa,1,6714,20,5371,1231,Credit Card,Standard,Shipped
+ORD1094,2025-09-02,Customer_93,Male,43,Mumbai,Maharashtra,West,Electronics,Laptop,Dell Inspiron,1,8320,0,8320,2093,Credit Card,Standard,Returned
+ORD1095,2025-01-27,Customer_94,Male,56,Kolkata,West Bengal,East,Furniture,Chair,Office Chair,1,15840,15,13464,2850,Credit Card,Same Day,Shipped
+ORD1096,2025-08-20,Customer_95,Male,41,Kolkata,West Bengal,East,Furniture,Sofa,3-Seater Sofa,3,37092,15,94585,25649,Credit Card,Same Day,Cancelled
+ORD1097,2025-09-12,Customer_96,Female,27,Delhi,Delhi,North,Clothing,Women,Kurti,1,47932,10,43139,8728,COD,Standard,Returned
+ORD1098,2025-05-01,Customer_97,Male,31,Mumbai,Maharashtra,West,Electronics,Mobile,Samsung Galaxy,1,769,20,615,150,Credit Card,Same Day,Delivered
+ORD1099,2025-03-09,Customer_98,Male,20,Chandigarh,Chandigarh,North,Electronics,Headphones,Boat Rockerz,1,17102,5,16247,3377,Debit Card,Standard,Shipped
+ORD1100,2025-07-07,Customer_99,Male,31,Mohali,Punjab,North,Electronics,Headphones,Boat Rockerz,1,24632,0,24632,3091,Net Banking,Express,Returned
+ORD1101,2025-05-05,Customer_100,Male,30,Mohali,Punjab,North,Electronics,Headphones,Boat Rockerz,4,25281,5,96068,17970,Credit Card,Same Day,Returned
+ORD1102,2025-03-13,Customer_101,Male,39,Mumbai,Maharashtra,West,Electronics,Mobile,Samsung Galaxy,4,43662,15,148451,37997,COD,Standard,Shipped
+ORD1103,2025-02-26,Customer_102,Male,24,Mohali,Punjab,North,Electronics,Mobile,Samsung Galaxy,3,16506,20,39614,6767,Net Banking,Standard,Shipped
+ORD1104,2025-11-17,Customer_103,Female,46,Bengaluru,Karnataka,South,Furniture,Table,Study Table,2,36628,5,69593,15488,Net Banking,Same Day,Cancelled
+ORD1105,2025-11-24,Customer_104,Female,46,Delhi,Delhi,North,Electronics,Laptop,Dell Inspiron,5,3329,5,15813,3791,Credit Card,Standard,Cancelled
+ORD1106,2025-04-23,Customer_105,Female,18,Delhi,Delhi,North,Furniture,Sofa,3-Seater Sofa,2,12129,20,19406,3059,UPI,Express,Cancelled
+ORD1107,2025-06-03,Customer_106,Male,28,Kolkata,West Bengal,East,Electronics,Mobile,Samsung Galaxy,5,7615,10,34268,5835,Net Banking,Standard,Returned
+ORD1108,2025-09-02,Customer_107,Male,42,Chandigarh,Chandigarh,North,Clothing,Kids,Jacket,3,2684,5,7649,1469,Net Banking,Same Day,Delivered
+ORD1109,2025-03-20,Customer_108,Male,21,Kolkata,West Bengal,East,Clothing,Men,T-Shirt,1,34126,15,29007,7318,Debit Card,Same Day,Shipped
+ORD1110,2025-11-03,Customer_109,Male,19,Bengaluru,Karnataka,South,Electronics,Mobile,Samsung Galaxy,2,31601,5,60042,6471,Net Banking,Same Day,Returned
+ORD1111,2025-02-02,Customer_110,Male,43,Chandigarh,Chandigarh,North,Clothing,Kids,Jacket,1,24932,5,23685,5437,Debit Card,Standard,Shipped
+ORD1112,2025-05-19,Customer_111,Male,54,Kolkata,West Bengal,East,Electronics,Headphones,Boat Rockerz,3,12103,0,36309,4776,Credit Card,Standard,Returned
+ORD1113,2025-01-17,Customer_112,Male,32,Chandigarh,Chandigarh,North,Clothing,Men,T-Shirt,5,6669,10,30011,4541,UPI,Standard,Shipped
+ORD1114,2025-01-24,Customer_113,Female,35,Bengaluru,Karnataka,South,Clothing,Men,T-Shirt,5,27670,10,124515,32257,COD,Standard,Returned
+ORD1115,2025-08-12,Customer_114,Female,53,Bengaluru,Karnataka,South,Furniture,Sofa,3-Seater Sofa,5,44235,15,187999,26837,COD,Express,Cancelled
+ORD1116,2025-09-30,Customer_115,Female,46,Chandigarh,Chandigarh,North,Electronics,Laptop,Dell Inspiron,3,5846,0,17538,3442,COD,Express,Shipped
+ORD1117,2025-04-29,Customer_116,Female,31,Mohali,Punjab,North,Clothing,Kids,Jacket,2,42882,0,85764,16241,Credit Card,Standard,Cancelled
+ORD1118,2025-08-06,Customer_117,Female,40,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,5,7060,20,28240,4699,UPI,Standard,Delivered
+ORD1119,2025-04-14,Customer_118,Female,35,Kolkata,West Bengal,East,Clothing,Kids,Jacket,3,44804,20,107530,8979,Net Banking,Express,Delivered
+ORD1120,2025-06-27,Customer_119,Male,39,Mumbai,Maharashtra,West,Clothing,Kids,Jacket,2,1838,15,3125,556,Debit Card,Standard,Delivered
+ORD1121,2025-09-28,Customer_120,Female,18,Bengaluru,Karnataka,South,Furniture,Chair,Office Chair,4,30325,5,115235,16708,Net Banking,Standard,Delivered
+ORD1122,2025-04-27,Customer_121,Male,39,Kolkata,West Bengal,East,Clothing,Kids,Jacket,2,34797,5,66114,14516,Debit Card,Express,Cancelled
+ORD1123,2025-10-07,Customer_122,Female,24,Mohali,Punjab,North,Clothing,Women,Kurti,4,31888,15,108419,18529,Net Banking,Same Day,Shipped
+ORD1124,2025-08-14,Customer_123,Male,53,Mohali,Punjab,North,Clothing,Women,Kurti,1,39139,15,33268,7413,Credit Card,Express,Delivered
+ORD1125,2025-08-04,Customer_124,Female,20,Mumbai,Maharashtra,West,Furniture,Table,Study Table,3,16858,15,42988,7865,COD,Express,Shipped
+ORD1126,2025-01-21,Customer_125,Male,24,Mohali,Punjab,North,Electronics,Mobile,Samsung Galaxy,5,18180,20,72720,9628,COD,Same Day,Cancelled
+ORD1127,2025-10-14,Customer_126,Male,49,Delhi,Delhi,North,Clothing,Men,T-Shirt,3,43870,10,118449,14822,COD,Same Day,Returned
+ORD1128,2025-06-20,Customer_127,Male,33,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,2,34477,0,68954,16163,Net Banking,Standard,Delivered
+ORD1129,2025-10-23,Customer_128,Female,44,Mumbai,Maharashtra,West,Electronics,Laptop,Dell Inspiron,2,45112,20,72179,15918,Debit Card,Standard,Shipped
+ORD1130,2025-01-10,Customer_129,Female,53,Kolkata,West Bengal,East,Furniture,Chair,Office Chair,2,7609,15,12935,1727,Debit Card,Standard,Shipped
+ORD1131,2025-07-10,Customer_130,Female,19,Mohali,Punjab,North,Clothing,Kids,Jacket,5,49966,15,212356,25385,Net Banking,Same Day,Returned
+ORD1132,2025-06-10,Customer_131,Male,30,Mohali,Punjab,North,Electronics,Laptop,Dell Inspiron,1,19488,15,16565,2326,Credit Card,Express,Cancelled
+ORD1133,2025-06-14,Customer_132,Male,38,Kolkata,West Bengal,East,Furniture,Sofa,3-Seater Sofa,5,48322,10,217449,44213,Debit Card,Express,Delivered
+ORD1134,2025-05-27,Customer_133,Female,40,Delhi,Delhi,North,Furniture,Sofa,3-Seater Sofa,4,24261,20,77635,7342,Credit Card,Standard,Shipped
+ORD1135,2025-01-20,Customer_134,Female,27,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,1,26931,20,21545,3198,UPI,Standard,Cancelled
+ORD1136,2025-08-02,Customer_135,Female,20,Mohali,Punjab,North,Electronics,Mobile,Samsung Galaxy,4,25236,5,95897,24811,Debit Card,Standard,Shipped
+ORD1137,2025-05-20,Customer_136,Male,30,Mumbai,Maharashtra,West,Electronics,Laptop,Dell Inspiron,2,2187,15,3718,437,COD,Express,Shipped
+ORD1138,2025-01-07,Customer_137,Female,32,Bengaluru,Karnataka,South,Clothing,Kids,Jacket,4,29778,5,113156,13077,COD,Standard,Shipped
+ORD1139,2025-10-30,Customer_138,Female,23,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,2,34494,0,68988,15105,Net Banking,Express,Cancelled
+ORD1140,2025-06-14,Customer_139,Female,53,Delhi,Delhi,North,Clothing,Kids,Jacket,4,2570,5,9766,1071,COD,Express,Shipped
+ORD1141,2025-06-15,Customer_140,Male,28,Mohali,Punjab,North,Clothing,Men,T-Shirt,4,13148,15,44703,4295,UPI,Same Day,Delivered
+ORD1142,2025-01-06,Customer_141,Male,40,Delhi,Delhi,North,Clothing,Men,T-Shirt,1,11831,20,9465,2315,UPI,Same Day,Returned
+ORD1143,2025-10-18,Customer_142,Female,46,Bengaluru,Karnataka,South,Furniture,Chair,Office Chair,4,8753,20,28010,5772,Net Banking,Express,Shipped
+ORD1144,2025-10-28,Customer_143,Male,27,Delhi,Delhi,North,Furniture,Table,Study Table,1,35241,10,31717,5313,UPI,Express,Delivered
+ORD1145,2025-08-01,Customer_144,Male,56,Bengaluru,Karnataka,South,Clothing,Men,T-Shirt,3,29621,20,71090,11487,UPI,Express,Delivered
+ORD1146,2025-09-15,Customer_145,Female,32,Chandigarh,Chandigarh,North,Clothing,Kids,Jacket,1,10447,20,8358,2340,COD,Standard,Returned
+ORD1147,2025-12-12,Customer_146,Male,22,Kolkata,West Bengal,East,Clothing,Kids,Jacket,4,48196,20,154227,17723,COD,Standard,Returned
+ORD1148,2025-04-30,Customer_147,Male,43,Kolkata,West Bengal,East,Clothing,Men,T-Shirt,3,18289,20,43894,7752,UPI,Standard,Cancelled
+ORD1149,2025-11-18,Customer_148,Female,57,Bengaluru,Karnataka,South,Furniture,Chair,Office Chair,1,48308,20,38646,5962,Credit Card,Standard,Cancelled
+ORD1150,2025-10-06,Customer_149,Male,25,Chandigarh,Chandigarh,North,Clothing,Women,Kurti,3,4080,15,10404,1412,Debit Card,Standard,Delivered
+ORD1151,2025-07-16,Customer_150,Male,59,Chandigarh,Chandigarh,North,Furniture,Chair,Office Chair,4,6790,5,25802,2625,COD,Express,Returned
+ORD1152,2025-07-24,Customer_151,Male,32,Bengaluru,Karnataka,South,Clothing,Women,Kurti,3,6203,5,17679,3179,Credit Card,Standard,Returned
+ORD1153,2025-03-02,Customer_152,Female,36,Bengaluru,Karnataka,South,Furniture,Sofa,3-Seater Sofa,2,28110,5,53409,10555,COD,Standard,Delivered
+ORD1154,2025-02-08,Customer_153,Male,49,Mumbai,Maharashtra,West,Furniture,Table,Study Table,2,48982,15,83269,16557,Debit Card,Express,Returned
+ORD1155,2025-02-13,Customer_154,Female,38,Kolkata,West Bengal,East,Electronics,Mobile,Samsung Galaxy,2,3484,5,6620,674,COD,Same Day,Delivered
+ORD1156,2025-09-27,Customer_155,Female,57,Mohali,Punjab,North,Clothing,Kids,Jacket,4,33348,15,113383,21139,UPI,Standard,Cancelled
+ORD1157,2025-12-12,Customer_156,Female,48,Kolkata,West Bengal,East,Electronics,Headphones,Boat Rockerz,4,25864,10,93110,24827,UPI,Same Day,Shipped
+ORD1158,2025-11-05,Customer_157,Female,27,Kolkata,West Bengal,East,Electronics,Headphones,Boat Rockerz,4,7853,20,25130,4937,Debit Card,Express,Returned
+ORD1159,2025-09-18,Customer_158,Male,49,Mumbai,Maharashtra,West,Electronics,Headphones,Boat Rockerz,5,30961,0,154805,25355,COD,Standard,Shipped
+ORD1160,2025-03-17,Customer_159,Male,33,Delhi,Delhi,North,Clothing,Men,T-Shirt,4,33861,20,108355,14812,Credit Card,Standard,Delivered
+ORD1161,2025-07-11,Customer_160,Female,24,Chandigarh,Chandigarh,North,Furniture,Sofa,3-Seater Sofa,5,24055,5,114261,20749,Credit Card,Same Day,Shipped
+ORD1162,2025-09-01,Customer_161,Male,34,Delhi,Delhi,North,Clothing,Men,T-Shirt,1,41319,0,41319,3732,Debit Card,Standard,Delivered
+ORD1163,2025-09-10,Customer_162,Male,51,Delhi,Delhi,North,Furniture,Sofa,3-Seater Sofa,4,23770,15,80818,12642,UPI,Express,Delivered
+ORD1164,2025-06-29,Customer_163,Female,32,Delhi,Delhi,North,Furniture,Table,Study Table,5,40800,0,204000,25253,Debit Card,Same Day,Delivered
+ORD1165,2025-10-14,Customer_164,Female,46,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,4,45670,20,146144,25611,UPI,Express,Returned
+ORD1166,2025-11-04,Customer_165,Female,55,Mumbai,Maharashtra,West,Furniture,Chair,Office Chair,1,28766,20,23013,4772,COD,Standard,Returned
+ORD1167,2025-12-16,Customer_166,Male,28,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,4,31228,5,118666,25564,UPI,Same Day,Shipped
+ORD1168,2025-06-09,Customer_167,Male,28,Mohali,Punjab,North,Electronics,Laptop,Dell Inspiron,1,32325,10,29093,8078,Debit Card,Express,Shipped
+ORD1169,2025-09-20,Customer_168,Female,49,Mohali,Punjab,North,Electronics,Mobile,Samsung Galaxy,3,30200,10,81540,15966,Debit Card,Express,Returned
+ORD1170,2025-08-11,Customer_169,Female,42,Mohali,Punjab,North,Electronics,Headphones,Boat Rockerz,2,14753,15,25080,2252,COD,Express,Shipped
+ORD1171,2025-08-18,Customer_170,Female,18,Bengaluru,Karnataka,South,Furniture,Sofa,3-Seater Sofa,4,17543,15,59646,12279,Net Banking,Same Day,Shipped
+ORD1172,2025-03-29,Customer_171,Female,21,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,1,34959,5,33211,7429,UPI,Same Day,Returned
+ORD1173,2025-09-08,Customer_172,Female,36,Chandigarh,Chandigarh,North,Furniture,Table,Study Table,2,43996,0,87992,7433,COD,Standard,Delivered
+ORD1174,2025-09-21,Customer_173,Female,23,Chandigarh,Chandigarh,North,Clothing,Kids,Jacket,3,18592,0,55776,8151,UPI,Same Day,Shipped
+ORD1175,2025-06-05,Customer_174,Female,52,Kolkata,West Bengal,East,Clothing,Men,T-Shirt,2,25562,10,46012,4168,Credit Card,Standard,Returned
+ORD1176,2025-09-30,Customer_175,Male,30,Mumbai,Maharashtra,West,Electronics,Mobile,Samsung Galaxy,3,6224,10,16805,1798,COD,Express,Cancelled
+ORD1177,2025-09-18,Customer_176,Male,47,Delhi,Delhi,North,Furniture,Table,Study Table,5,39087,15,166120,46163,UPI,Standard,Shipped
+ORD1178,2025-05-06,Customer_177,Male,30,Bengaluru,Karnataka,South,Clothing,Men,T-Shirt,1,26480,5,25156,6942,Net Banking,Express,Shipped
+ORD1179,2025-03-18,Customer_178,Female,30,Chandigarh,Chandigarh,North,Clothing,Men,T-Shirt,3,38934,20,93442,8152,UPI,Same Day,Shipped
+ORD1180,2025-11-26,Customer_179,Male,41,Chandigarh,Chandigarh,North,Electronics,Laptop,Dell Inspiron,3,15020,20,36048,4588,Debit Card,Standard,Delivered
+ORD1181,2025-03-27,Customer_180,Female,30,Mohali,Punjab,North,Furniture,Table,Study Table,3,45814,0,137442,35413,UPI,Standard,Returned
+ORD1182,2025-08-29,Customer_181,Male,22,Mumbai,Maharashtra,West,Furniture,Sofa,3-Seater Sofa,4,46391,5,176286,17884,Debit Card,Same Day,Cancelled
+ORD1183,2025-11-16,Customer_182,Female,41,Chandigarh,Chandigarh,North,Clothing,Women,Kurti,4,32818,10,118145,24207,Debit Card,Express,Returned
+ORD1184,2025-12-25,Customer_183,Female,48,Bengaluru,Karnataka,South,Electronics,Headphones,Boat Rockerz,4,39458,10,142049,31761,Credit Card,Express,Shipped
+ORD1185,2025-02-16,Customer_184,Male,37,Delhi,Delhi,North,Furniture,Chair,Office Chair,4,46235,5,175693,18389,Credit Card,Express,Returned
+ORD1186,2025-09-23,Customer_185,Female,21,Mohali,Punjab,North,Clothing,Men,T-Shirt,3,41533,0,124599,21163,Debit Card,Same Day,Cancelled
+ORD1187,2025-05-29,Customer_186,Female,51,Kolkata,West Bengal,East,Furniture,Sofa,3-Seater Sofa,4,27250,20,87200,24218,Credit Card,Standard,Shipped
+ORD1188,2025-11-14,Customer_187,Male,26,Chandigarh,Chandigarh,North,Clothing,Kids,Jacket,2,23194,20,37110,4237,Net Banking,Standard,Delivered
+ORD1189,2025-05-21,Customer_188,Male,42,Mumbai,Maharashtra,West,Electronics,Laptop,Dell Inspiron,1,37532,0,37532,7258,UPI,Standard,Shipped
+ORD1190,2025-11-04,Customer_189,Male,58,Bengaluru,Karnataka,South,Furniture,Sofa,3-Seater Sofa,2,5535,20,8856,2172,Credit Card,Standard,Returned
+ORD1191,2025-06-26,Customer_190,Female,51,Mohali,Punjab,North,Furniture,Table,Study Table,5,25921,10,116645,22299,Net Banking,Same Day,Delivered
+ORD1192,2025-01-12,Customer_191,Female,37,Mohali,Punjab,North,Clothing,Men,T-Shirt,5,4705,0,23525,3758,UPI,Standard,Returned
+ORD1193,2025-11-08,Customer_192,Male,18,Chandigarh,Chandigarh,North,Electronics,Mobile,Samsung Galaxy,1,39671,10,35704,8046,Net Banking,Express,Returned
+ORD1194,2025-02-24,Customer_193,Female,22,Mohali,Punjab,North,Furniture,Chair,Office Chair,5,21374,5,101527,17763,COD,Same Day,Delivered
+ORD1195,2025-09-10,Customer_194,Male,34,Delhi,Delhi,North,Electronics,Headphones,Boat Rockerz,4,16605,0,66420,18435,Net Banking,Standard,Delivered
+ORD1196,2025-04-08,Customer_195,Female,59,Bengaluru,Karnataka,South,Furniture,Chair,Office Chair,1,36093,0,36093,6002,Credit Card,Same Day,Returned
+ORD1197,2025-03-27,Customer_196,Female,28,Mohali,Punjab,North,Furniture,Sofa,3-Seater Sofa,4,3054,10,10994,2155,Credit Card,Standard,Cancelled
+ORD1198,2025-04-25,Customer_197,Female,59,Chandigarh,Chandigarh,North,Clothing,Kids,Jacket,1,24592,20,19674,2110,Debit Card,Express,Returned
+ORD1199,2025-04-09,Customer_198,Male,26,Mohali,Punjab,North,Furniture,Sofa,3-Seater Sofa,4,34316,5,130401,14250,COD,Same Day,Shipped
+ORD1200,2025-10-25,Customer_199,Male,27,Mohali,Punjab,North,Furniture,Chair,Office Chair,4,19015,20,60848,15248,Net Banking,Same Day,Cancelled
+ORD1201,2025-08-21,Customer_200,Male,18,Mohali,Punjab,North,Furniture,Sofa,3-Seater Sofa,1,45331,20,36265,8682,Credit Card,Express,Cancelled
+ORD1202,2025-01-17,Customer_201,Male,43,Mohali,Punjab,North,Furniture,Table,Study Table,4,18290,10,65844,12702,Debit Card,Same Day,Shipped
+ORD1203,2025-09-25,Customer_202,Female,18,Chandigarh,Chandigarh,North,Furniture,Chair,Office Chair,1,34875,20,27900,4453,UPI,Same Day,Cancelled
+ORD1204,2025-05-02,Customer_203,Male,26,Chandigarh,Chandigarh,North,Clothing,Men,T-Shirt,3,44035,5,125500,29253,Net Banking,Same Day,Delivered
+ORD1205,2025-04-19,Customer_204,Male,36,Delhi,Delhi,North,Clothing,Women,Kurti,5,30923,15,131423,15060,Net Banking,Standard,Cancelled
+ORD1206,2025-07-26,Customer_205,Female,32,Kolkata,West Bengal,East,Electronics,Headphones,Boat Rockerz,2,9245,10,16641,2954,Credit Card,Same Day,Cancelled
+ORD1207,2025-12-09,Customer_206,Male,21,Chandigarh,Chandigarh,North,Furniture,Sofa,3-Seater Sofa,2,7988,5,15177,1286,COD,Express,Cancelled
+ORD1208,2025-03-12,Customer_207,Male,36,Chandigarh,Chandigarh,North,Electronics,Mobile,Samsung Galaxy,3,16031,10,43284,7478,COD,Standard,Delivered
+ORD1209,2025-10-13,Customer_208,Female,47,Kolkata,West Bengal,East,Clothing,Kids,Jacket,1,21200,10,19080,3500,Net Banking,Express,Delivered
+ORD1210,2025-01-01,Customer_209,Female,39,Bengaluru,Karnataka,South,Electronics,Headphones,Boat Rockerz,5,48987,10,220442,57256,Debit Card,Standard,Cancelled
+ORD1211,2025-07-23,Customer_210,Female,44,Mohali,Punjab,North,Furniture,Sofa,3-Seater Sofa,1,32280,10,29052,6355,Debit Card,Standard,Delivered
+ORD1212,2025-05-04,Customer_211,Male,41,Bengaluru,Karnataka,South,Electronics,Laptop,Dell Inspiron,2,14323,15,24349,3505,Net Banking,Express,Shipped
+ORD1213,2025-05-08,Customer_212,Female,23,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,3,45791,10,123636,31621,Credit Card,Same Day,Returned
+ORD1214,2025-01-19,Customer_213,Female,36,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,4,38771,20,124067,11921,COD,Standard,Cancelled
+ORD1215,2025-04-20,Customer_214,Female,59,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,1,45531,5,43254,10071,Net Banking,Standard,Returned
+ORD1216,2025-03-27,Customer_215,Female,55,Chandigarh,Chandigarh,North,Electronics,Laptop,Dell Inspiron,2,49057,20,78491,15316,Net Banking,Standard,Returned
+ORD1217,2025-04-24,Customer_216,Female,56,Mohali,Punjab,North,Clothing,Kids,Jacket,1,42038,5,39936,3795,Debit Card,Standard,Cancelled
+ORD1218,2025-07-18,Customer_217,Male,21,Delhi,Delhi,North,Furniture,Table,Study Table,2,37866,15,64372,9021,Net Banking,Same Day,Shipped
+ORD1219,2025-08-19,Customer_218,Male,43,Delhi,Delhi,North,Clothing,Kids,Jacket,5,34158,20,136632,15025,COD,Express,Returned
+ORD1220,2025-06-30,Customer_219,Male,36,Mumbai,Maharashtra,West,Clothing,Kids,Jacket,4,46705,15,158797,17278,Debit Card,Express,Delivered
+ORD1221,2025-02-07,Customer_220,Female,53,Mohali,Punjab,North,Clothing,Kids,Jacket,2,455,20,728,132,Debit Card,Standard,Cancelled
+ORD1222,2025-06-20,Customer_221,Female,26,Bengaluru,Karnataka,South,Furniture,Chair,Office Chair,5,45601,5,216605,37619,UPI,Standard,Delivered
+ORD1223,2025-02-27,Customer_222,Male,24,Mumbai,Maharashtra,West,Electronics,Laptop,Dell Inspiron,4,29909,5,113654,14382,Debit Card,Same Day,Delivered
+ORD1224,2025-02-04,Customer_223,Male,48,Bengaluru,Karnataka,South,Electronics,Laptop,Dell Inspiron,4,33139,20,106045,24779,Credit Card,Same Day,Returned
+ORD1225,2025-12-23,Customer_224,Female,32,Mumbai,Maharashtra,West,Furniture,Chair,Office Chair,2,17573,10,31631,6017,Credit Card,Express,Returned
+ORD1226,2025-03-19,Customer_225,Female,54,Chandigarh,Chandigarh,North,Electronics,Headphones,Boat Rockerz,5,27301,0,136505,17936,UPI,Standard,Cancelled
+ORD1227,2025-05-28,Customer_226,Female,26,Kolkata,West Bengal,East,Furniture,Chair,Office Chair,2,48002,5,91204,15551,UPI,Standard,Delivered
+ORD1228,2025-03-19,Customer_227,Male,29,Bengaluru,Karnataka,South,Electronics,Mobile,Samsung Galaxy,3,37067,5,105641,25891,Credit Card,Standard,Shipped
+ORD1229,2025-05-17,Customer_228,Male,39,Chandigarh,Chandigarh,North,Clothing,Men,T-Shirt,4,38472,10,138499,16339,Debit Card,Standard,Shipped
+ORD1230,2025-10-16,Customer_229,Male,52,Kolkata,West Bengal,East,Clothing,Men,T-Shirt,2,42916,15,72957,6873,Debit Card,Standard,Delivered
+ORD1231,2025-12-07,Customer_230,Male,27,Mumbai,Maharashtra,West,Furniture,Sofa,3-Seater Sofa,3,42135,10,113765,28418,UPI,Express,Delivered
+ORD1232,2025-03-04,Customer_231,Female,24,Mohali,Punjab,North,Electronics,Headphones,Boat Rockerz,3,5197,15,13252,3666,Net Banking,Same Day,Delivered
+ORD1233,2025-08-28,Customer_232,Female,34,Mohali,Punjab,North,Clothing,Kids,Jacket,4,35727,20,114326,17022,UPI,Standard,Returned
+ORD1234,2025-07-03,Customer_233,Male,36,Mumbai,Maharashtra,West,Clothing,Kids,Jacket,2,10814,15,18384,1647,COD,Standard,Shipped
+ORD1235,2025-03-31,Customer_234,Female,23,Delhi,Delhi,North,Electronics,Headphones,Boat Rockerz,2,32203,20,51525,7452,Debit Card,Same Day,Delivered
+ORD1236,2025-12-19,Customer_235,Female,22,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,1,36023,5,34222,9538,Debit Card,Express,Returned
+ORD1237,2025-01-11,Customer_236,Male,27,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,4,45654,5,173485,27468,Net Banking,Standard,Returned
+ORD1238,2025-09-18,Customer_237,Male,19,Chandigarh,Chandigarh,North,Clothing,Kids,Jacket,1,13164,5,12506,1991,COD,Express,Returned
+ORD1239,2025-10-30,Customer_238,Male,47,Chandigarh,Chandigarh,North,Clothing,Women,Kurti,5,2023,5,9609,2365,Net Banking,Express,Cancelled
+ORD1240,2025-09-27,Customer_239,Male,36,Mumbai,Maharashtra,West,Clothing,Kids,Jacket,3,26797,0,80391,9007,Net Banking,Same Day,Cancelled
+ORD1241,2025-01-04,Customer_240,Female,42,Mohali,Punjab,North,Furniture,Sofa,3-Seater Sofa,4,13963,5,53059,9000,UPI,Express,Shipped
+ORD1242,2025-07-19,Customer_241,Male,56,Mohali,Punjab,North,Electronics,Mobile,Samsung Galaxy,2,12430,5,23617,4118,Net Banking,Same Day,Returned
+ORD1243,2025-06-01,Customer_242,Female,47,Delhi,Delhi,North,Furniture,Sofa,3-Seater Sofa,1,49862,5,47369,4156,Debit Card,Standard,Delivered
+ORD1244,2025-04-17,Customer_243,Female,23,Mumbai,Maharashtra,West,Furniture,Table,Study Table,3,49372,10,133304,36822,Net Banking,Standard,Returned
+ORD1245,2025-12-22,Customer_244,Male,21,Mohali,Punjab,North,Furniture,Sofa,3-Seater Sofa,4,4373,20,13994,1843,Credit Card,Same Day,Delivered
+ORD1246,2025-04-10,Customer_245,Male,54,Mohali,Punjab,North,Clothing,Women,Kurti,3,9950,10,26865,2259,Debit Card,Same Day,Returned
+ORD1247,2025-02-20,Customer_246,Female,40,Bengaluru,Karnataka,South,Furniture,Table,Study Table,5,31471,5,149487,35900,UPI,Express,Shipped
+ORD1248,2025-12-19,Customer_247,Female,23,Kolkata,West Bengal,East,Electronics,Mobile,Samsung Galaxy,1,20391,20,16313,3032,UPI,Standard,Delivered
+ORD1249,2025-05-10,Customer_248,Female,26,Chandigarh,Chandigarh,North,Electronics,Laptop,Dell Inspiron,2,10061,15,17104,3425,Net Banking,Standard,Cancelled
+ORD1250,2025-11-01,Customer_249,Female,41,Mohali,Punjab,North,Clothing,Kids,Jacket,4,11066,0,44264,11900,Net Banking,Express,Cancelled
+ORD1251,2025-07-10,Customer_250,Male,53,Kolkata,West Bengal,East,Clothing,Men,T-Shirt,1,7750,10,6975,1647,Credit Card,Same Day,Shipped
+ORD1252,2025-11-24,Customer_251,Male,49,Bengaluru,Karnataka,South,Clothing,Women,Kurti,4,46136,5,175317,15199,Debit Card,Standard,Shipped
+ORD1253,2025-05-27,Customer_252,Male,50,Delhi,Delhi,North,Clothing,Kids,Jacket,2,35554,0,71108,17998,UPI,Same Day,Shipped
+ORD1254,2025-07-08,Customer_253,Female,36,Chandigarh,Chandigarh,North,Electronics,Laptop,Dell Inspiron,2,3420,20,5472,978,Credit Card,Standard,Cancelled
+ORD1255,2025-02-18,Customer_254,Female,21,Chandigarh,Chandigarh,North,Electronics,Mobile,Samsung Galaxy,3,33702,5,96051,9727,Credit Card,Standard,Shipped
+ORD1256,2025-07-08,Customer_255,Male,20,Delhi,Delhi,North,Clothing,Kids,Jacket,3,6988,15,17819,3471,Debit Card,Express,Delivered
+ORD1257,2025-11-15,Customer_256,Male,56,Mohali,Punjab,North,Furniture,Chair,Office Chair,2,44801,15,76162,13787,Debit Card,Same Day,Shipped
+ORD1258,2025-09-13,Customer_257,Male,39,Mohali,Punjab,North,Electronics,Headphones,Boat Rockerz,5,47133,10,212099,51582,Net Banking,Same Day,Cancelled
+ORD1259,2025-01-30,Customer_258,Male,33,Delhi,Delhi,North,Electronics,Headphones,Boat Rockerz,4,7871,15,26761,7081,Net Banking,Standard,Delivered
+ORD1260,2025-04-17,Customer_259,Female,56,Kolkata,West Bengal,East,Clothing,Kids,Jacket,4,5736,5,21797,4715,Credit Card,Standard,Returned
+ORD1261,2025-07-19,Customer_260,Male,48,Delhi,Delhi,North,Electronics,Headphones,Boat Rockerz,4,49905,0,199620,27102,UPI,Standard,Shipped
+ORD1262,2025-08-29,Customer_261,Female,47,Mumbai,Maharashtra,West,Furniture,Sofa,3-Seater Sofa,1,28790,20,23032,5037,COD,Express,Shipped
+ORD1263,2025-05-26,Customer_262,Female,26,Mohali,Punjab,North,Clothing,Kids,Jacket,4,45985,15,156349,30285,UPI,Same Day,Cancelled
+ORD1264,2025-05-31,Customer_263,Male,41,Bengaluru,Karnataka,South,Furniture,Sofa,3-Seater Sofa,3,45810,5,130559,16367,COD,Standard,Returned
+ORD1265,2025-08-08,Customer_264,Female,60,Delhi,Delhi,North,Clothing,Men,T-Shirt,3,13934,10,37622,3407,Credit Card,Standard,Returned
+ORD1266,2025-03-20,Customer_265,Female,54,Mohali,Punjab,North,Electronics,Laptop,Dell Inspiron,3,44147,15,112575,20344,Credit Card,Standard,Cancelled
+ORD1267,2025-11-02,Customer_266,Male,27,Bengaluru,Karnataka,South,Electronics,Headphones,Boat Rockerz,4,42167,10,151801,24922,Net Banking,Same Day,Delivered
+ORD1268,2025-05-30,Customer_267,Female,24,Chandigarh,Chandigarh,North,Electronics,Mobile,Samsung Galaxy,5,35563,10,160034,14346,Credit Card,Same Day,Cancelled
+ORD1269,2025-03-17,Customer_268,Female,31,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,1,37386,0,37386,4498,Net Banking,Express,Delivered
+ORD1270,2025-06-23,Customer_269,Male,36,Kolkata,West Bengal,East,Furniture,Sofa,3-Seater Sofa,1,16691,15,14187,1183,Debit Card,Standard,Shipped
+ORD1271,2025-06-08,Customer_270,Male,34,Chandigarh,Chandigarh,North,Electronics,Laptop,Dell Inspiron,3,38179,15,97356,22618,Net Banking,Express,Delivered
+ORD1272,2025-08-06,Customer_271,Male,32,Mohali,Punjab,North,Electronics,Headphones,Boat Rockerz,1,14592,0,14592,3805,Credit Card,Same Day,Returned
+ORD1273,2025-11-07,Customer_272,Male,35,Delhi,Delhi,North,Furniture,Sofa,3-Seater Sofa,5,12844,5,61009,13821,COD,Standard,Shipped
+ORD1274,2025-06-28,Customer_273,Male,49,Mumbai,Maharashtra,West,Furniture,Chair,Office Chair,5,24104,5,114494,18869,Credit Card,Same Day,Returned
+ORD1275,2025-12-28,Customer_274,Female,43,Mohali,Punjab,North,Clothing,Kids,Jacket,2,42412,10,76342,15752,Net Banking,Standard,Shipped
+ORD1276,2025-01-26,Customer_275,Male,38,Chandigarh,Chandigarh,North,Electronics,Headphones,Boat Rockerz,2,8198,0,16396,2550,Net Banking,Standard,Cancelled
+ORD1277,2025-10-20,Customer_276,Male,31,Bengaluru,Karnataka,South,Electronics,Laptop,Dell Inspiron,5,39359,15,167276,27402,COD,Standard,Cancelled
+ORD1278,2025-11-07,Customer_277,Male,37,Delhi,Delhi,North,Clothing,Kids,Jacket,1,13978,20,11182,1220,UPI,Express,Delivered
+ORD1279,2025-02-26,Customer_278,Female,35,Bengaluru,Karnataka,South,Furniture,Chair,Office Chair,1,20980,5,19931,2683,Net Banking,Same Day,Cancelled
+ORD1280,2025-07-19,Customer_279,Female,23,Chandigarh,Chandigarh,North,Furniture,Table,Study Table,4,17685,20,56592,9700,UPI,Express,Shipped
+ORD1281,2025-05-02,Customer_280,Female,29,Mumbai,Maharashtra,West,Electronics,Headphones,Boat Rockerz,4,44809,15,152351,37745,Net Banking,Express,Shipped
+ORD1282,2025-01-27,Customer_281,Female,24,Mohali,Punjab,North,Furniture,Sofa,3-Seater Sofa,2,34863,5,66240,9779,COD,Express,Shipped
+ORD1283,2025-04-18,Customer_282,Male,23,Kolkata,West Bengal,East,Furniture,Chair,Office Chair,4,22278,10,80201,20929,Debit Card,Same Day,Returned
+ORD1284,2025-11-20,Customer_283,Male,41,Mohali,Punjab,North,Clothing,Women,Kurti,3,35874,10,96860,15135,COD,Express,Delivered
+ORD1285,2025-06-27,Customer_284,Male,25,Mohali,Punjab,North,Electronics,Laptop,Dell Inspiron,2,22413,0,44826,8625,Net Banking,Standard,Shipped
+ORD1286,2025-03-31,Customer_285,Male,57,Kolkata,West Bengal,East,Clothing,Men,T-Shirt,5,16838,15,71562,10155,COD,Same Day,Delivered
+ORD1287,2025-04-10,Customer_286,Female,27,Bengaluru,Karnataka,South,Electronics,Laptop,Dell Inspiron,2,30041,10,54074,4542,Credit Card,Standard,Cancelled
+ORD1288,2025-01-13,Customer_287,Female,60,Bengaluru,Karnataka,South,Furniture,Sofa,3-Seater Sofa,1,21521,20,17217,3981,Credit Card,Standard,Shipped
+ORD1289,2025-10-25,Customer_288,Female,19,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,2,23130,5,43947,3574,UPI,Standard,Returned
+ORD1290,2025-02-27,Customer_289,Female,47,Chandigarh,Chandigarh,North,Clothing,Women,Kurti,5,48538,0,242690,50989,Debit Card,Standard,Delivered
+ORD1291,2025-10-14,Customer_290,Male,54,Mumbai,Maharashtra,West,Furniture,Table,Study Table,5,9547,20,38188,6898,COD,Standard,Delivered
+ORD1292,2025-07-22,Customer_291,Female,19,Bengaluru,Karnataka,South,Electronics,Headphones,Boat Rockerz,4,2255,10,8118,1660,Net Banking,Same Day,Cancelled
+ORD1293,2025-08-26,Customer_292,Male,48,Mumbai,Maharashtra,West,Furniture,Chair,Office Chair,3,4601,20,11042,904,UPI,Same Day,Delivered
+ORD1294,2025-04-24,Customer_293,Female,54,Mumbai,Maharashtra,West,Clothing,Kids,Jacket,1,35888,10,32299,7157,UPI,Express,Delivered
+ORD1295,2025-08-28,Customer_294,Female,36,Mumbai,Maharashtra,West,Clothing,Women,Kurti,4,45369,5,172402,26871,Debit Card,Same Day,Shipped
+ORD1296,2025-01-21,Customer_295,Male,44,Chandigarh,Chandigarh,North,Furniture,Chair,Office Chair,2,25591,20,40946,9923,Net Banking,Standard,Returned
+ORD1297,2025-09-07,Customer_296,Male,24,Bengaluru,Karnataka,South,Clothing,Women,Kurti,2,33894,15,57620,7004,COD,Express,Cancelled
+ORD1298,2025-06-29,Customer_297,Female,57,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,1,13883,0,13883,3854,UPI,Express,Delivered
+ORD1299,2025-01-03,Customer_298,Female,34,Delhi,Delhi,North,Furniture,Chair,Office Chair,5,37442,15,159129,17716,Credit Card,Express,Cancelled
+ORD1300,2025-08-09,Customer_299,Male,47,Chandigarh,Chandigarh,North,Furniture,Table,Study Table,3,9368,5,26699,6378,UPI,Standard,Returned
+ORD1301,2025-05-20,Customer_300,Female,32,Mohali,Punjab,North,Clothing,Men,T-Shirt,1,17035,20,13628,3625,Credit Card,Same Day,Delivered
+ORD1302,2025-02-16,Customer_301,Male,39,Chandigarh,Chandigarh,North,Furniture,Table,Study Table,1,9524,5,9048,2386,COD,Same Day,Cancelled
+ORD1303,2025-07-05,Customer_302,Female,28,Kolkata,West Bengal,East,Furniture,Chair,Office Chair,3,31590,15,80555,6516,COD,Same Day,Shipped
+ORD1304,2025-10-20,Customer_303,Male,57,Bengaluru,Karnataka,South,Furniture,Sofa,3-Seater Sofa,2,45873,15,77984,20219,COD,Standard,Delivered
+ORD1305,2025-11-07,Customer_304,Male,60,Mumbai,Maharashtra,West,Electronics,Mobile,Samsung Galaxy,2,4029,0,8058,2125,Credit Card,Standard,Shipped
+ORD1306,2025-08-05,Customer_305,Male,45,Kolkata,West Bengal,East,Furniture,Chair,Office Chair,2,8497,20,13595,2722,Credit Card,Same Day,Delivered
+ORD1307,2025-08-18,Customer_306,Female,52,Delhi,Delhi,North,Furniture,Table,Study Table,5,25779,15,109561,18701,Net Banking,Express,Cancelled
+ORD1308,2025-04-10,Customer_307,Female,60,Bengaluru,Karnataka,South,Furniture,Table,Study Table,3,5949,0,17847,4770,Debit Card,Express,Cancelled
+ORD1309,2025-09-28,Customer_308,Male,19,Chandigarh,Chandigarh,North,Clothing,Women,Kurti,1,23677,15,20125,3111,UPI,Standard,Returned
+ORD1310,2025-04-18,Customer_309,Female,40,Mumbai,Maharashtra,West,Clothing,Kids,Jacket,5,2872,15,12206,1747,UPI,Same Day,Returned
+ORD1311,2025-09-19,Customer_310,Male,45,Delhi,Delhi,North,Clothing,Kids,Jacket,2,49287,10,88717,17502,UPI,Same Day,Cancelled
+ORD1312,2025-07-29,Customer_311,Male,39,Kolkata,West Bengal,East,Electronics,Laptop,Dell Inspiron,2,44914,0,89828,10190,Net Banking,Same Day,Cancelled
+ORD1313,2025-07-18,Customer_312,Male,47,Chandigarh,Chandigarh,North,Clothing,Women,Kurti,4,19879,15,67589,13588,Debit Card,Standard,Returned
+ORD1314,2025-07-01,Customer_313,Male,59,Delhi,Delhi,North,Electronics,Headphones,Boat Rockerz,4,4264,5,16203,2865,Credit Card,Express,Shipped
+ORD1315,2025-10-15,Customer_314,Female,20,Chandigarh,Chandigarh,North,Furniture,Chair,Office Chair,4,15352,10,55267,4926,COD,Express,Cancelled
+ORD1316,2025-03-19,Customer_315,Female,29,Chandigarh,Chandigarh,North,Furniture,Chair,Office Chair,3,10698,5,30489,3713,Net Banking,Standard,Shipped
+ORD1317,2025-04-03,Customer_316,Female,48,Delhi,Delhi,North,Clothing,Men,T-Shirt,2,11403,5,21666,2047,Credit Card,Same Day,Shipped
+ORD1318,2025-05-15,Customer_317,Male,44,Delhi,Delhi,North,Clothing,Kids,Jacket,5,5558,5,26401,3648,COD,Express,Returned
+ORD1319,2025-03-07,Customer_318,Female,22,Bengaluru,Karnataka,South,Clothing,Kids,Jacket,1,10573,20,8458,1665,UPI,Standard,Cancelled
+ORD1320,2025-06-12,Customer_319,Male,55,Mumbai,Maharashtra,West,Furniture,Table,Study Table,1,27962,15,23768,4187,Credit Card,Express,Returned
+ORD1321,2025-01-28,Customer_320,Male,42,Mumbai,Maharashtra,West,Furniture,Chair,Office Chair,4,43191,15,146849,34995,Net Banking,Standard,Delivered
+ORD1322,2025-09-14,Customer_321,Female,44,Chandigarh,Chandigarh,North,Furniture,Sofa,3-Seater Sofa,2,30466,20,48746,6956,COD,Express,Cancelled
+ORD1323,2025-12-28,Customer_322,Female,55,Bengaluru,Karnataka,South,Electronics,Mobile,Samsung Galaxy,1,17424,0,17424,4852,COD,Standard,Delivered
+ORD1324,2025-06-07,Customer_323,Male,41,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,4,39949,5,151806,13145,COD,Standard,Returned
+ORD1325,2025-03-26,Customer_324,Male,26,Delhi,Delhi,North,Furniture,Sofa,3-Seater Sofa,3,28505,0,85515,14468,Debit Card,Standard,Cancelled
+ORD1326,2025-12-10,Customer_325,Male,56,Mohali,Punjab,North,Clothing,Women,Kurti,5,10032,5,47652,7220,Net Banking,Standard,Shipped
+ORD1327,2025-10-15,Customer_326,Female,18,Kolkata,West Bengal,East,Furniture,Sofa,3-Seater Sofa,3,48706,15,124200,17103,UPI,Express,Returned
+ORD1328,2025-08-16,Customer_327,Male,31,Delhi,Delhi,North,Furniture,Chair,Office Chair,1,23675,10,21308,5964,Debit Card,Standard,Shipped
+ORD1329,2025-05-29,Customer_328,Female,27,Chandigarh,Chandigarh,North,Electronics,Headphones,Boat Rockerz,3,44936,0,134808,14807,UPI,Same Day,Shipped
+ORD1330,2025-07-30,Customer_329,Female,38,Kolkata,West Bengal,East,Electronics,Laptop,Dell Inspiron,1,9403,10,8463,851,COD,Standard,Returned
+ORD1331,2025-04-19,Customer_330,Male,24,Bengaluru,Karnataka,South,Furniture,Sofa,3-Seater Sofa,3,40247,5,114704,24331,Net Banking,Standard,Returned
+ORD1332,2025-05-25,Customer_331,Male,50,Chandigarh,Chandigarh,North,Furniture,Sofa,3-Seater Sofa,3,27562,15,70283,11207,UPI,Express,Returned
+ORD1333,2025-02-01,Customer_332,Female,50,Bengaluru,Karnataka,South,Furniture,Sofa,3-Seater Sofa,3,30976,10,83635,12522,Net Banking,Same Day,Shipped
+ORD1334,2025-11-27,Customer_333,Female,24,Chandigarh,Chandigarh,North,Furniture,Sofa,3-Seater Sofa,3,10034,10,27092,5395,Credit Card,Express,Cancelled
+ORD1335,2025-07-23,Customer_334,Female,31,Delhi,Delhi,North,Clothing,Women,Kurti,5,17799,15,75646,14129,Credit Card,Same Day,Shipped
+ORD1336,2025-10-12,Customer_335,Female,48,Chandigarh,Chandigarh,North,Furniture,Sofa,3-Seater Sofa,2,46213,10,83183,17927,Net Banking,Standard,Returned
+ORD1337,2025-10-06,Customer_336,Female,42,Bengaluru,Karnataka,South,Furniture,Sofa,3-Seater Sofa,1,21887,5,20793,5554,Credit Card,Same Day,Returned
+ORD1338,2025-08-06,Customer_337,Male,32,Chandigarh,Chandigarh,North,Clothing,Men,T-Shirt,4,41544,20,132941,34076,Debit Card,Express,Returned
+ORD1339,2025-12-23,Customer_338,Male,39,Mumbai,Maharashtra,West,Furniture,Chair,Office Chair,4,16216,10,58378,7911,COD,Express,Delivered
+ORD1340,2025-01-15,Customer_339,Male,57,Mumbai,Maharashtra,West,Furniture,Chair,Office Chair,4,14950,10,53820,13287,UPI,Standard,Delivered
+ORD1341,2025-09-27,Customer_340,Male,41,Mohali,Punjab,North,Electronics,Mobile,Samsung Galaxy,1,31677,5,30093,8336,UPI,Express,Cancelled
+ORD1342,2025-10-27,Customer_341,Female,50,Chandigarh,Chandigarh,North,Furniture,Table,Study Table,5,21998,20,87992,23077,Debit Card,Standard,Delivered
+ORD1343,2025-05-08,Customer_342,Female,44,Chandigarh,Chandigarh,North,Clothing,Men,T-Shirt,3,32896,5,93754,23711,Credit Card,Standard,Shipped
+ORD1344,2025-04-18,Customer_343,Male,37,Mohali,Punjab,North,Furniture,Table,Study Table,5,17065,10,76793,19294,Net Banking,Express,Delivered
+ORD1345,2025-04-09,Customer_344,Male,54,Delhi,Delhi,North,Electronics,Laptop,Dell Inspiron,4,8427,0,33708,6178,Net Banking,Standard,Delivered
+ORD1346,2025-10-04,Customer_345,Female,60,Delhi,Delhi,North,Furniture,Sofa,3-Seater Sofa,1,38049,15,32342,7891,UPI,Express,Delivered
+ORD1347,2025-05-24,Customer_346,Female,49,Bengaluru,Karnataka,South,Electronics,Headphones,Boat Rockerz,2,42369,10,76264,21328,Credit Card,Standard,Returned
+ORD1348,2025-02-12,Customer_347,Female,30,Kolkata,West Bengal,East,Clothing,Men,T-Shirt,4,28882,10,103975,10965,Net Banking,Express,Returned
+ORD1349,2025-04-06,Customer_348,Male,25,Mohali,Punjab,North,Furniture,Table,Study Table,2,10445,15,17757,4215,Credit Card,Standard,Delivered
+ORD1350,2025-09-27,Customer_349,Male,34,Kolkata,West Bengal,East,Furniture,Table,Study Table,5,43704,10,196668,24438,Credit Card,Standard,Delivered
+ORD1351,2025-07-05,Customer_350,Male,59,Delhi,Delhi,North,Clothing,Kids,Jacket,5,4540,5,21565,4934,Credit Card,Express,Shipped
+ORD1352,2025-10-18,Customer_351,Female,52,Kolkata,West Bengal,East,Clothing,Kids,Jacket,2,14433,0,28866,5518,Credit Card,Same Day,Returned
+ORD1353,2025-08-06,Customer_352,Male,54,Bengaluru,Karnataka,South,Electronics,Laptop,Dell Inspiron,4,7087,5,26931,3539,Credit Card,Same Day,Shipped
+ORD1354,2025-05-13,Customer_353,Male,56,Kolkata,West Bengal,East,Clothing,Kids,Jacket,1,2811,10,2530,363,Net Banking,Same Day,Returned
+ORD1355,2025-01-03,Customer_354,Male,51,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,5,5699,0,28495,6707,UPI,Same Day,Delivered
+ORD1356,2025-06-28,Customer_355,Male,58,Chandigarh,Chandigarh,North,Furniture,Sofa,3-Seater Sofa,4,15227,5,57863,15178,UPI,Standard,Shipped
+ORD1357,2025-06-07,Customer_356,Male,49,Mohali,Punjab,North,Furniture,Table,Study Table,3,11001,5,31353,3714,COD,Express,Delivered
+ORD1358,2025-09-14,Customer_357,Male,32,Delhi,Delhi,North,Clothing,Kids,Jacket,3,27373,0,82119,12456,Credit Card,Standard,Returned
+ORD1359,2025-08-09,Customer_358,Female,55,Mohali,Punjab,North,Clothing,Women,Kurti,4,12734,0,50936,10493,Credit Card,Standard,Cancelled
+ORD1360,2025-09-17,Customer_359,Female,57,Mohali,Punjab,North,Electronics,Laptop,Dell Inspiron,2,26315,5,49999,6062,COD,Standard,Shipped
+ORD1361,2025-08-12,Customer_360,Female,33,Mumbai,Maharashtra,West,Furniture,Table,Study Table,1,11679,15,9927,858,COD,Same Day,Returned
+ORD1362,2025-04-30,Customer_361,Female,58,Chandigarh,Chandigarh,North,Clothing,Men,T-Shirt,5,34815,0,174075,38286,UPI,Standard,Cancelled
+ORD1363,2025-03-01,Customer_362,Male,50,Kolkata,West Bengal,East,Clothing,Men,T-Shirt,5,32995,10,148478,33780,Credit Card,Standard,Shipped
+ORD1364,2025-03-10,Customer_363,Female,19,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,4,4440,20,14208,3808,Net Banking,Standard,Delivered
+ORD1365,2025-12-29,Customer_364,Male,55,Delhi,Delhi,North,Electronics,Laptop,Dell Inspiron,5,36857,0,184285,48325,Net Banking,Standard,Delivered
+ORD1366,2025-02-10,Customer_365,Male,29,Kolkata,West Bengal,East,Clothing,Men,T-Shirt,1,44757,20,35806,4151,Debit Card,Express,Cancelled
+ORD1367,2025-07-10,Customer_366,Female,56,Delhi,Delhi,North,Clothing,Men,T-Shirt,1,45309,0,45309,5196,Debit Card,Express,Delivered
+ORD1368,2025-03-20,Customer_367,Male,23,Mumbai,Maharashtra,West,Electronics,Mobile,Samsung Galaxy,4,24060,0,96240,26239,Debit Card,Express,Returned
+ORD1369,2025-09-09,Customer_368,Female,26,Bengaluru,Karnataka,South,Furniture,Table,Study Table,5,26626,10,119817,20731,Debit Card,Same Day,Shipped
+ORD1370,2025-12-24,Customer_369,Female,46,Bengaluru,Karnataka,South,Furniture,Chair,Office Chair,4,15743,20,50378,10631,UPI,Same Day,Shipped
+ORD1371,2025-08-04,Customer_370,Female,45,Delhi,Delhi,North,Clothing,Men,T-Shirt,1,20876,10,18788,3683,Debit Card,Express,Returned
+ORD1372,2025-05-12,Customer_371,Female,19,Bengaluru,Karnataka,South,Furniture,Chair,Office Chair,3,31619,5,90114,10949,Debit Card,Same Day,Returned
+ORD1373,2025-08-15,Customer_372,Female,51,Mohali,Punjab,North,Clothing,Kids,Jacket,4,26497,15,90090,15792,UPI,Same Day,Returned
+ORD1374,2025-10-14,Customer_373,Female,18,Mohali,Punjab,North,Furniture,Sofa,3-Seater Sofa,2,40986,5,77873,7916,COD,Express,Cancelled
+ORD1375,2025-12-01,Customer_374,Male,49,Chandigarh,Chandigarh,North,Electronics,Laptop,Dell Inspiron,5,30330,0,151650,38175,UPI,Standard,Returned
+ORD1376,2025-09-26,Customer_375,Male,27,Mohali,Punjab,North,Furniture,Table,Study Table,4,29516,0,118064,31635,UPI,Standard,Shipped
+ORD1377,2025-03-14,Customer_376,Male,43,Chandigarh,Chandigarh,North,Electronics,Headphones,Boat Rockerz,2,23876,5,45364,10278,Debit Card,Standard,Delivered
+ORD1378,2025-11-17,Customer_377,Female,49,Kolkata,West Bengal,East,Electronics,Laptop,Dell Inspiron,4,42122,15,143215,12424,Net Banking,Standard,Returned
+ORD1379,2025-04-29,Customer_378,Male,52,Chandigarh,Chandigarh,North,Clothing,Men,T-Shirt,2,21394,0,42788,5401,Debit Card,Same Day,Delivered
+ORD1380,2025-06-10,Customer_379,Female,59,Mohali,Punjab,North,Furniture,Chair,Office Chair,1,13498,0,13498,3290,UPI,Same Day,Returned
+ORD1381,2025-07-14,Customer_380,Male,47,Mumbai,Maharashtra,West,Clothing,Kids,Jacket,2,1315,0,2630,677,Net Banking,Standard,Returned
+ORD1382,2025-01-08,Customer_381,Female,26,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,3,47658,15,121528,19458,UPI,Express,Delivered
+ORD1383,2025-10-23,Customer_382,Female,28,Chandigarh,Chandigarh,North,Furniture,Chair,Office Chair,2,28385,15,48255,4611,COD,Standard,Shipped
+ORD1384,2025-12-17,Customer_383,Male,36,Bengaluru,Karnataka,South,Furniture,Chair,Office Chair,2,21641,20,34626,7873,COD,Standard,Returned
+ORD1385,2025-07-04,Customer_384,Female,36,Kolkata,West Bengal,East,Clothing,Men,T-Shirt,1,25930,20,20744,5253,Net Banking,Standard,Returned
+ORD1386,2025-01-31,Customer_385,Male,25,Chandigarh,Chandigarh,North,Furniture,Chair,Office Chair,4,27938,20,89402,15555,Credit Card,Same Day,Cancelled
+ORD1387,2025-05-28,Customer_386,Male,23,Mohali,Punjab,North,Electronics,Headphones,Boat Rockerz,2,29539,10,53170,10477,Debit Card,Same Day,Shipped
+ORD1388,2025-07-18,Customer_387,Male,20,Delhi,Delhi,North,Electronics,Headphones,Boat Rockerz,1,10308,5,9793,2584,Credit Card,Standard,Delivered
+ORD1389,2025-02-03,Customer_388,Female,22,Kolkata,West Bengal,East,Furniture,Chair,Office Chair,2,35661,5,67756,18534,Debit Card,Express,Shipped
+ORD1390,2025-11-20,Customer_389,Male,28,Kolkata,West Bengal,East,Furniture,Table,Study Table,1,20362,20,16290,1668,UPI,Same Day,Delivered
+ORD1391,2025-01-18,Customer_390,Male,27,Chandigarh,Chandigarh,North,Electronics,Laptop,Dell Inspiron,5,32131,20,128524,32048,Net Banking,Same Day,Shipped
+ORD1392,2025-09-08,Customer_391,Female,59,Kolkata,West Bengal,East,Furniture,Chair,Office Chair,5,17549,5,83358,18433,Debit Card,Standard,Returned
+ORD1393,2025-02-20,Customer_392,Female,53,Mohali,Punjab,North,Electronics,Mobile,Samsung Galaxy,4,34667,0,138668,38145,UPI,Express,Cancelled
+ORD1394,2025-04-24,Customer_393,Female,45,Delhi,Delhi,North,Electronics,Headphones,Boat Rockerz,3,13468,15,34343,3497,UPI,Same Day,Delivered
+ORD1395,2025-06-30,Customer_394,Female,58,Mohali,Punjab,North,Electronics,Mobile,Samsung Galaxy,4,31229,10,112424,19990,UPI,Express,Returned
+ORD1396,2025-09-19,Customer_395,Female,35,Mohali,Punjab,North,Clothing,Women,Kurti,2,36472,0,72944,16592,Net Banking,Standard,Delivered
+ORD1397,2025-10-06,Customer_396,Male,29,Mumbai,Maharashtra,West,Furniture,Chair,Office Chair,4,38488,0,153952,28150,COD,Standard,Shipped
+ORD1398,2025-10-09,Customer_397,Female,52,Kolkata,West Bengal,East,Clothing,Kids,Jacket,2,39896,20,63834,17411,Debit Card,Same Day,Shipped
+ORD1399,2025-08-17,Customer_398,Male,33,Mohali,Punjab,North,Electronics,Laptop,Dell Inspiron,3,13724,10,37055,3810,Net Banking,Standard,Returned
+ORD1400,2025-09-09,Customer_399,Male,21,Mumbai,Maharashtra,West,Clothing,Women,Kurti,4,974,15,3312,738,Net Banking,Standard,Delivered
+ORD1401,2025-03-18,Customer_400,Male,37,Mohali,Punjab,North,Furniture,Table,Study Table,1,13974,0,13974,1672,COD,Express,Shipped
+ORD1402,2025-11-30,Customer_401,Male,25,Chandigarh,Chandigarh,North,Clothing,Kids,Jacket,2,3530,10,6354,1157,Net Banking,Express,Delivered
+ORD1403,2025-01-03,Customer_402,Female,47,Mohali,Punjab,North,Electronics,Laptop,Dell Inspiron,4,44964,20,143885,18900,Credit Card,Same Day,Delivered
+ORD1404,2025-10-05,Customer_403,Male,56,Kolkata,West Bengal,East,Furniture,Chair,Office Chair,2,30944,0,61888,12219,COD,Standard,Delivered
+ORD1405,2025-12-04,Customer_404,Male,60,Bengaluru,Karnataka,South,Clothing,Men,T-Shirt,4,37159,0,148636,23972,Net Banking,Same Day,Returned
+ORD1406,2025-09-07,Customer_405,Female,60,Kolkata,West Bengal,East,Electronics,Mobile,Samsung Galaxy,4,24795,10,89262,24767,UPI,Same Day,Cancelled
+ORD1407,2025-03-28,Customer_406,Male,30,Bengaluru,Karnataka,South,Clothing,Men,T-Shirt,1,22828,5,21687,3990,COD,Same Day,Delivered
+ORD1408,2025-08-24,Customer_407,Male,25,Chandigarh,Chandigarh,North,Furniture,Sofa,3-Seater Sofa,1,24236,5,23024,5436,Debit Card,Standard,Cancelled
+ORD1409,2025-11-09,Customer_408,Female,57,Mohali,Punjab,North,Clothing,Women,Kurti,2,21758,5,41340,7722,Credit Card,Standard,Cancelled
+ORD1410,2025-01-24,Customer_409,Female,49,Bengaluru,Karnataka,South,Electronics,Mobile,Samsung Galaxy,3,20916,20,50198,6770,Net Banking,Standard,Delivered
+ORD1411,2025-02-22,Customer_410,Male,27,Bengaluru,Karnataka,South,Furniture,Chair,Office Chair,1,27804,20,22243,5762,UPI,Standard,Returned
+ORD1412,2025-11-25,Customer_411,Female,53,Kolkata,West Bengal,East,Electronics,Laptop,Dell Inspiron,1,28783,5,27344,5239,COD,Express,Shipped
+ORD1413,2025-02-23,Customer_412,Female,43,Mumbai,Maharashtra,West,Furniture,Table,Study Table,1,49624,5,47143,9697,COD,Same Day,Returned
+ORD1414,2025-04-21,Customer_413,Female,29,Mohali,Punjab,North,Furniture,Table,Study Table,1,11168,10,10051,1513,Net Banking,Same Day,Returned
+ORD1415,2025-03-11,Customer_414,Female,49,Mumbai,Maharashtra,West,Electronics,Headphones,Boat Rockerz,2,32160,15,54672,12743,Net Banking,Same Day,Returned
+ORD1416,2025-01-19,Customer_415,Male,58,Kolkata,West Bengal,East,Electronics,Mobile,Samsung Galaxy,2,38722,10,69700,13878,Net Banking,Express,Returned
+ORD1417,2025-08-11,Customer_416,Female,32,Chandigarh,Chandigarh,North,Clothing,Women,Kurti,2,39433,20,63093,8853,Debit Card,Same Day,Delivered
+ORD1418,2025-07-30,Customer_417,Female,31,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,2,31818,15,54091,10594,Net Banking,Express,Shipped
+ORD1419,2025-09-05,Customer_418,Female,41,Kolkata,West Bengal,East,Furniture,Sofa,3-Seater Sofa,1,5127,10,4614,1057,Net Banking,Express,Delivered
+ORD1420,2025-12-27,Customer_419,Male,20,Delhi,Delhi,North,Clothing,Kids,Jacket,3,20324,10,54875,7905,Debit Card,Same Day,Delivered
+ORD1421,2025-06-23,Customer_420,Female,46,Mohali,Punjab,North,Electronics,Mobile,Samsung Galaxy,3,31462,20,75509,6578,Net Banking,Same Day,Delivered
+ORD1422,2025-04-26,Customer_421,Male,44,Mumbai,Maharashtra,West,Furniture,Chair,Office Chair,3,30983,5,88302,20579,UPI,Standard,Shipped
+ORD1423,2025-11-10,Customer_422,Male,45,Delhi,Delhi,North,Clothing,Women,Kurti,1,6407,5,6087,1040,Debit Card,Standard,Shipped
+ORD1424,2025-07-06,Customer_423,Female,33,Kolkata,West Bengal,East,Furniture,Table,Study Table,2,24958,15,42429,7410,Debit Card,Standard,Delivered
+ORD1425,2025-03-28,Customer_424,Male,26,Mumbai,Maharashtra,West,Clothing,Women,Kurti,1,24123,20,19298,2480,Net Banking,Standard,Returned
+ORD1426,2025-10-08,Customer_425,Male,54,Chandigarh,Chandigarh,North,Clothing,Men,T-Shirt,1,42523,5,40397,11117,COD,Same Day,Delivered
+ORD1427,2025-04-29,Customer_426,Female,49,Kolkata,West Bengal,East,Clothing,Men,T-Shirt,2,8115,10,14607,2797,Net Banking,Same Day,Delivered
+ORD1428,2025-01-31,Customer_427,Male,27,Mumbai,Maharashtra,West,Clothing,Women,Kurti,2,47297,0,94594,13798,Credit Card,Express,Delivered
+ORD1429,2025-07-13,Customer_428,Female,47,Mohali,Punjab,North,Furniture,Table,Study Table,2,21882,5,41576,7192,Debit Card,Same Day,Shipped
+ORD1430,2025-10-28,Customer_429,Male,28,Bengaluru,Karnataka,South,Clothing,Kids,Jacket,4,18681,0,74724,19008,Credit Card,Standard,Delivered
+ORD1431,2025-02-08,Customer_430,Male,21,Delhi,Delhi,North,Electronics,Headphones,Boat Rockerz,3,28155,5,80242,9702,Debit Card,Express,Returned
+ORD1432,2025-11-01,Customer_431,Female,37,Kolkata,West Bengal,East,Clothing,Men,T-Shirt,5,8224,20,32896,7803,Net Banking,Standard,Cancelled
+ORD1433,2025-03-06,Customer_432,Male,40,Bengaluru,Karnataka,South,Furniture,Chair,Office Chair,4,6813,20,21802,5043,COD,Same Day,Shipped
+ORD1434,2025-04-23,Customer_433,Female,18,Mohali,Punjab,North,Furniture,Table,Study Table,1,10844,20,8675,1413,Debit Card,Same Day,Delivered
+ORD1435,2025-09-05,Customer_434,Male,32,Kolkata,West Bengal,East,Clothing,Men,T-Shirt,5,24679,0,123395,12902,Credit Card,Express,Returned
+ORD1436,2025-02-21,Customer_435,Female,42,Kolkata,West Bengal,East,Furniture,Chair,Office Chair,5,45170,0,225850,31492,UPI,Standard,Delivered
+ORD1437,2025-09-16,Customer_436,Male,25,Kolkata,West Bengal,East,Clothing,Kids,Jacket,5,6611,10,29750,5637,Debit Card,Standard,Delivered
+ORD1438,2025-05-31,Customer_437,Male,60,Kolkata,West Bengal,East,Clothing,Men,T-Shirt,3,10084,0,30252,8032,COD,Express,Cancelled
+ORD1439,2025-12-08,Customer_438,Female,49,Delhi,Delhi,North,Furniture,Table,Study Table,2,22539,5,42824,5450,UPI,Standard,Cancelled
+ORD1440,2025-05-21,Customer_439,Female,59,Mumbai,Maharashtra,West,Clothing,Women,Kurti,2,8900,20,14240,2464,Net Banking,Standard,Returned
+ORD1441,2025-03-20,Customer_440,Male,42,Mohali,Punjab,North,Electronics,Mobile,Samsung Galaxy,5,39584,0,197920,24550,UPI,Express,Delivered
+ORD1442,2025-12-26,Customer_441,Female,54,Kolkata,West Bengal,East,Furniture,Table,Study Table,2,29246,0,58492,12377,Net Banking,Express,Returned
+ORD1443,2025-05-11,Customer_442,Male,37,Mumbai,Maharashtra,West,Electronics,Headphones,Boat Rockerz,2,27606,5,52451,7485,Credit Card,Same Day,Shipped
+ORD1444,2025-09-09,Customer_443,Female,31,Kolkata,West Bengal,East,Electronics,Mobile,Samsung Galaxy,5,47059,0,235295,41004,Debit Card,Express,Delivered
+ORD1445,2025-12-02,Customer_444,Female,43,Bengaluru,Karnataka,South,Clothing,Women,Kurti,5,15925,10,71663,8098,COD,Standard,Shipped
+ORD1446,2025-06-27,Customer_445,Female,28,Kolkata,West Bengal,East,Clothing,Kids,Jacket,5,26844,10,120798,31627,UPI,Standard,Returned
+ORD1447,2025-07-20,Customer_446,Female,23,Mohali,Punjab,North,Furniture,Sofa,3-Seater Sofa,4,37348,5,141922,33912,UPI,Standard,Delivered
+ORD1448,2025-12-22,Customer_447,Female,58,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,5,32018,15,136077,32205,Net Banking,Same Day,Returned
+ORD1449,2025-10-11,Customer_448,Male,49,Delhi,Delhi,North,Clothing,Kids,Jacket,3,26713,10,72125,10771,Debit Card,Same Day,Delivered
+ORD1450,2025-10-30,Customer_449,Female,27,Chandigarh,Chandigarh,North,Furniture,Chair,Office Chair,1,7039,20,5631,970,Credit Card,Standard,Returned
+ORD1451,2025-05-08,Customer_450,Female,52,Bengaluru,Karnataka,South,Furniture,Table,Study Table,2,14747,5,28019,2733,COD,Same Day,Shipped
+ORD1452,2025-03-18,Customer_451,Female,40,Kolkata,West Bengal,East,Electronics,Headphones,Boat Rockerz,2,48440,20,77504,21396,Credit Card,Express,Cancelled
+ORD1453,2025-03-09,Customer_452,Male,47,Mohali,Punjab,North,Electronics,Laptop,Dell Inspiron,1,47763,0,47763,12915,UPI,Standard,Shipped
+ORD1454,2025-09-08,Customer_453,Male,50,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,2,8769,20,14030,1693,Debit Card,Express,Delivered
+ORD1455,2025-08-26,Customer_454,Female,28,Kolkata,West Bengal,East,Furniture,Sofa,3-Seater Sofa,4,19089,0,76356,11586,COD,Express,Delivered
+ORD1456,2025-04-26,Customer_455,Female,33,Kolkata,West Bengal,East,Electronics,Laptop,Dell Inspiron,4,48142,15,163683,29167,COD,Same Day,Delivered
+ORD1457,2025-11-10,Customer_456,Male,27,Delhi,Delhi,North,Furniture,Sofa,3-Seater Sofa,1,4988,15,4240,860,Credit Card,Express,Returned
+ORD1458,2025-11-27,Customer_457,Male,24,Chandigarh,Chandigarh,North,Clothing,Kids,Jacket,2,34415,10,61947,14626,Net Banking,Standard,Returned
+ORD1459,2025-03-03,Customer_458,Female,20,Mohali,Punjab,North,Furniture,Table,Study Table,5,35850,5,170288,47009,COD,Express,Returned
+ORD1460,2025-03-21,Customer_459,Female,56,Mumbai,Maharashtra,West,Furniture,Sofa,3-Seater Sofa,5,19193,0,95965,12562,Credit Card,Standard,Delivered
+ORD1461,2025-07-22,Customer_460,Male,37,Mumbai,Maharashtra,West,Furniture,Sofa,3-Seater Sofa,2,42182,0,84364,15418,Debit Card,Standard,Cancelled
+ORD1462,2025-01-02,Customer_461,Male,42,Chandigarh,Chandigarh,North,Clothing,Kids,Jacket,3,2739,5,7806,2111,Credit Card,Standard,Cancelled
+ORD1463,2025-08-04,Customer_462,Male,34,Mohali,Punjab,North,Furniture,Chair,Office Chair,3,33582,15,85634,19025,Credit Card,Same Day,Cancelled
+ORD1464,2025-04-03,Customer_463,Female,34,Bengaluru,Karnataka,South,Furniture,Sofa,3-Seater Sofa,3,48148,20,115555,26106,Credit Card,Express,Cancelled
+ORD1465,2025-10-22,Customer_464,Female,36,Chandigarh,Chandigarh,North,Clothing,Women,Kurti,1,38957,20,31166,6886,Net Banking,Express,Cancelled
+ORD1466,2025-06-19,Customer_465,Male,48,Bengaluru,Karnataka,South,Furniture,Table,Study Table,4,11858,0,47432,12446,Net Banking,Standard,Cancelled
+ORD1467,2025-07-08,Customer_466,Male,35,Bengaluru,Karnataka,South,Furniture,Table,Study Table,1,42603,15,36213,8965,COD,Express,Shipped
+ORD1468,2025-06-15,Customer_467,Female,23,Mumbai,Maharashtra,West,Electronics,Laptop,Dell Inspiron,3,38693,15,98667,10098,UPI,Standard,Delivered
+ORD1469,2025-07-23,Customer_468,Female,41,Bengaluru,Karnataka,South,Clothing,Women,Kurti,3,1669,10,4506,721,COD,Express,Cancelled
+ORD1470,2025-11-21,Customer_469,Male,27,Delhi,Delhi,North,Clothing,Men,T-Shirt,1,45015,5,42764,4234,COD,Express,Returned
+ORD1471,2025-01-18,Customer_470,Female,24,Mohali,Punjab,North,Electronics,Mobile,Samsung Galaxy,2,16293,15,27698,2578,Debit Card,Standard,Delivered
+ORD1472,2025-08-07,Customer_471,Male,59,Kolkata,West Bengal,East,Furniture,Chair,Office Chair,1,4841,0,4841,1039,Credit Card,Standard,Shipped
+ORD1473,2025-02-28,Customer_472,Male,26,Mohali,Punjab,North,Furniture,Table,Study Table,3,18828,5,53660,13324,Debit Card,Same Day,Shipped
+ORD1474,2025-01-28,Customer_473,Female,20,Kolkata,West Bengal,East,Clothing,Kids,Jacket,4,25780,5,97964,24189,UPI,Same Day,Delivered
+ORD1475,2025-01-24,Customer_474,Male,40,Mohali,Punjab,North,Clothing,Men,T-Shirt,2,27551,0,55102,6641,UPI,Same Day,Returned
+ORD1476,2025-02-01,Customer_475,Female,41,Kolkata,West Bengal,East,Clothing,Men,T-Shirt,4,23704,5,90075,20524,Debit Card,Express,Returned
+ORD1477,2025-10-08,Customer_476,Female,54,Kolkata,West Bengal,East,Electronics,Mobile,Samsung Galaxy,1,44727,20,35782,5169,UPI,Same Day,Cancelled
+ORD1478,2025-11-22,Customer_477,Female,36,Chandigarh,Chandigarh,North,Furniture,Chair,Office Chair,2,20930,5,39767,10300,UPI,Standard,Returned
+ORD1479,2025-01-31,Customer_478,Male,50,Chandigarh,Chandigarh,North,Electronics,Headphones,Boat Rockerz,4,36591,20,117091,22314,Net Banking,Express,Cancelled
+ORD1480,2025-12-27,Customer_479,Female,45,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,3,49372,5,140710,31446,Credit Card,Same Day,Returned
+ORD1481,2025-07-18,Customer_480,Female,39,Mumbai,Maharashtra,West,Electronics,Mobile,Samsung Galaxy,5,29278,15,124432,21242,UPI,Same Day,Delivered
+ORD1482,2025-04-20,Customer_481,Male,41,Chandigarh,Chandigarh,North,Electronics,Laptop,Dell Inspiron,1,31444,5,29872,7061,UPI,Standard,Shipped
+ORD1483,2025-10-04,Customer_482,Female,55,Delhi,Delhi,North,Clothing,Women,Kurti,2,17113,5,32515,3503,UPI,Standard,Delivered
+ORD1484,2025-10-11,Customer_483,Male,54,Mumbai,Maharashtra,West,Furniture,Chair,Office Chair,1,24970,0,24970,4235,COD,Standard,Shipped
+ORD1485,2025-02-28,Customer_484,Female,33,Mohali,Punjab,North,Electronics,Headphones,Boat Rockerz,5,3113,0,15565,1632,COD,Express,Returned
+ORD1486,2025-05-14,Customer_485,Female,58,Mumbai,Maharashtra,West,Furniture,Sofa,3-Seater Sofa,3,9826,0,29478,5466,Debit Card,Standard,Returned
+ORD1487,2025-09-08,Customer_486,Female,38,Mumbai,Maharashtra,West,Clothing,Kids,Jacket,2,17769,0,35538,8693,COD,Standard,Shipped
+ORD1488,2025-10-07,Customer_487,Female,33,Chandigarh,Chandigarh,North,Electronics,Mobile,Samsung Galaxy,4,44471,10,160096,29799,Credit Card,Standard,Shipped
+ORD1489,2025-05-27,Customer_488,Male,33,Chandigarh,Chandigarh,North,Electronics,Laptop,Dell Inspiron,4,35115,5,133437,30181,Net Banking,Express,Cancelled
+ORD1490,2025-01-19,Customer_489,Male,38,Mohali,Punjab,North,Electronics,Headphones,Boat Rockerz,3,48522,5,138288,32410,COD,Same Day,Cancelled
+ORD1491,2025-06-08,Customer_490,Female,59,Chandigarh,Chandigarh,North,Furniture,Table,Study Table,4,20191,15,68649,9212,UPI,Same Day,Delivered
+ORD1492,2025-06-06,Customer_491,Male,43,Mumbai,Maharashtra,West,Furniture,Table,Study Table,1,38268,0,38268,4721,Debit Card,Standard,Cancelled
+ORD1493,2025-02-15,Customer_492,Female,59,Mohali,Punjab,North,Electronics,Laptop,Dell Inspiron,2,19124,5,36336,8218,Debit Card,Express,Shipped
+ORD1494,2025-01-06,Customer_493,Male,47,Bengaluru,Karnataka,South,Electronics,Headphones,Boat Rockerz,3,7842,10,21173,2726,Net Banking,Express,Delivered
+ORD1495,2025-12-07,Customer_494,Female,51,Chandigarh,Chandigarh,North,Electronics,Mobile,Samsung Galaxy,3,39356,10,106261,22013,Debit Card,Express,Cancelled
+ORD1496,2025-01-11,Customer_495,Female,54,Bengaluru,Karnataka,South,Electronics,Headphones,Boat Rockerz,5,21803,10,98114,15646,Debit Card,Express,Returned
+ORD1497,2025-12-04,Customer_496,Female,52,Chandigarh,Chandigarh,North,Electronics,Laptop,Dell Inspiron,3,8893,0,26679,3986,Net Banking,Standard,Cancelled
+ORD1498,2025-12-20,Customer_497,Female,21,Delhi,Delhi,North,Furniture,Table,Study Table,3,9822,5,27993,7617,COD,Express,Delivered
+ORD1499,2025-11-21,Customer_498,Female,30,Kolkata,West Bengal,East,Electronics,Laptop,Dell Inspiron,4,49035,10,176526,41260,Debit Card,Same Day,Delivered
+ORD1500,2025-07-21,Customer_499,Male,53,Mumbai,Maharashtra,West,Furniture,Sofa,3-Seater Sofa,4,19353,20,61930,16402,COD,Same Day,Delivered
+ORD1501,2025-07-18,Customer_500,Male,50,Kolkata,West Bengal,East,Clothing,Kids,Jacket,1,2900,10,2610,538,Credit Card,Express,Cancelled
+ORD1502,2025-07-06,Customer_501,Female,24,Mumbai,Maharashtra,West,Furniture,Table,Study Table,5,4426,0,22130,6019,UPI,Standard,Delivered
+ORD1503,2025-01-01,Customer_502,Female,33,Delhi,Delhi,North,Clothing,Kids,Jacket,2,19262,0,38524,5620,UPI,Standard,Shipped
+ORD1504,2025-05-12,Customer_503,Male,44,Mohali,Punjab,North,Furniture,Table,Study Table,2,25801,5,49022,8494,Debit Card,Standard,Delivered
+ORD1505,2025-03-07,Customer_504,Male,58,Bengaluru,Karnataka,South,Electronics,Headphones,Boat Rockerz,1,13771,10,12394,3291,Debit Card,Standard,Shipped
+ORD1506,2025-09-28,Customer_505,Male,40,Kolkata,West Bengal,East,Furniture,Chair,Office Chair,3,43003,10,116108,21280,Debit Card,Standard,Returned
+ORD1507,2025-07-16,Customer_506,Female,23,Bengaluru,Karnataka,South,Electronics,Laptop,Dell Inspiron,1,39139,5,37182,8892,Net Banking,Same Day,Shipped
+ORD1508,2025-09-16,Customer_507,Female,29,Bengaluru,Karnataka,South,Electronics,Laptop,Dell Inspiron,1,11962,20,9570,1183,Net Banking,Standard,Shipped
+ORD1509,2025-03-12,Customer_508,Female,23,Bengaluru,Karnataka,South,Clothing,Women,Kurti,5,49345,0,246725,66745,Credit Card,Standard,Cancelled
+ORD1510,2025-02-04,Customer_509,Female,59,Mohali,Punjab,North,Clothing,Women,Kurti,2,48183,5,91548,19697,COD,Standard,Cancelled
+ORD1511,2025-01-13,Customer_510,Male,46,Kolkata,West Bengal,East,Furniture,Table,Study Table,4,20896,20,66867,17017,COD,Same Day,Shipped
+ORD1512,2025-08-01,Customer_511,Female,25,Kolkata,West Bengal,East,Furniture,Table,Study Table,5,27956,20,111824,15005,COD,Express,Returned
+ORD1513,2025-06-02,Customer_512,Male,29,Mohali,Punjab,North,Clothing,Kids,Jacket,3,46164,15,117718,31335,Net Banking,Express,Returned
+ORD1514,2025-04-25,Customer_513,Female,52,Chandigarh,Chandigarh,North,Electronics,Headphones,Boat Rockerz,2,44746,20,71594,12853,UPI,Same Day,Returned
+ORD1515,2025-07-16,Customer_514,Male,52,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,4,13303,20,42570,11711,Credit Card,Same Day,Cancelled
+ORD1516,2025-04-28,Customer_515,Female,18,Mumbai,Maharashtra,West,Electronics,Headphones,Boat Rockerz,5,39373,20,157492,27036,Debit Card,Express,Returned
+ORD1517,2025-03-24,Customer_516,Male,27,Chandigarh,Chandigarh,North,Electronics,Laptop,Dell Inspiron,5,33614,5,159667,34776,Credit Card,Express,Returned
+ORD1518,2025-09-16,Customer_517,Male,27,Bengaluru,Karnataka,South,Clothing,Men,T-Shirt,5,12929,5,61413,13721,Debit Card,Standard,Shipped
+ORD1519,2025-10-21,Customer_518,Male,38,Bengaluru,Karnataka,South,Electronics,Headphones,Boat Rockerz,3,24207,20,58097,11328,Credit Card,Same Day,Cancelled
+ORD1520,2025-12-10,Customer_519,Male,50,Mohali,Punjab,North,Electronics,Mobile,Samsung Galaxy,2,32013,0,64026,13594,UPI,Standard,Returned
+ORD1521,2025-05-11,Customer_520,Female,57,Kolkata,West Bengal,East,Electronics,Mobile,Samsung Galaxy,5,15591,20,62364,17293,UPI,Same Day,Cancelled
+ORD1522,2025-11-30,Customer_521,Female,52,Delhi,Delhi,North,Electronics,Headphones,Boat Rockerz,1,36997,15,31447,8601,UPI,Same Day,Shipped
+ORD1523,2025-12-05,Customer_522,Female,50,Chandigarh,Chandigarh,North,Furniture,Table,Study Table,3,24174,10,65270,17856,Net Banking,Express,Cancelled
+ORD1524,2025-05-22,Customer_523,Male,43,Mohali,Punjab,North,Clothing,Women,Kurti,4,48409,5,183954,35647,Net Banking,Standard,Shipped
+ORD1525,2025-08-10,Customer_524,Female,22,Mumbai,Maharashtra,West,Clothing,Women,Kurti,4,2522,15,8575,1147,UPI,Same Day,Cancelled
+ORD1526,2025-02-19,Customer_525,Female,23,Mumbai,Maharashtra,West,Furniture,Table,Study Table,5,30294,20,121176,33298,COD,Same Day,Shipped
+ORD1527,2025-10-07,Customer_526,Male,43,Kolkata,West Bengal,East,Clothing,Kids,Jacket,1,22300,0,22300,1990,Debit Card,Same Day,Delivered
+ORD1528,2025-08-26,Customer_527,Male,24,Mumbai,Maharashtra,West,Clothing,Kids,Jacket,2,44632,10,80338,21687,Net Banking,Standard,Delivered
+ORD1529,2025-06-14,Customer_528,Female,28,Kolkata,West Bengal,East,Clothing,Women,Kurti,5,30400,0,152000,17934,Credit Card,Standard,Shipped
+ORD1530,2025-09-01,Customer_529,Male,53,Bengaluru,Karnataka,South,Furniture,Sofa,3-Seater Sofa,4,46767,5,177715,17071,UPI,Express,Shipped
+ORD1531,2025-08-18,Customer_530,Female,23,Delhi,Delhi,North,Electronics,Headphones,Boat Rockerz,2,29578,15,50283,10164,UPI,Express,Returned
+ORD1532,2025-09-19,Customer_531,Female,51,Mumbai,Maharashtra,West,Furniture,Chair,Office Chair,5,30537,15,129782,36199,Debit Card,Same Day,Returned
+ORD1533,2025-11-22,Customer_532,Female,58,Bengaluru,Karnataka,South,Clothing,Women,Kurti,1,39241,10,35317,6750,Debit Card,Standard,Shipped
+ORD1534,2025-11-05,Customer_533,Female,31,Mumbai,Maharashtra,West,Electronics,Headphones,Boat Rockerz,3,35616,15,90821,16599,Debit Card,Same Day,Cancelled
+ORD1535,2025-12-20,Customer_534,Female,40,Mohali,Punjab,North,Clothing,Women,Kurti,3,9399,0,28197,4483,Debit Card,Same Day,Cancelled
+ORD1536,2025-04-16,Customer_535,Female,23,Kolkata,West Bengal,East,Clothing,Men,T-Shirt,4,43925,5,166915,30500,UPI,Express,Returned
+ORD1537,2025-06-28,Customer_536,Female,42,Mohali,Punjab,North,Clothing,Kids,Jacket,3,10607,0,31821,3040,Net Banking,Express,Shipped
+ORD1538,2025-09-29,Customer_537,Female,22,Mumbai,Maharashtra,West,Furniture,Table,Study Table,2,19851,10,35732,3339,COD,Standard,Returned
+ORD1539,2025-12-09,Customer_538,Male,39,Kolkata,West Bengal,East,Furniture,Sofa,3-Seater Sofa,5,3905,0,19525,4468,Credit Card,Standard,Shipped
+ORD1540,2025-12-25,Customer_539,Female,23,Bengaluru,Karnataka,South,Clothing,Men,T-Shirt,1,31685,15,26932,2766,Net Banking,Same Day,Shipped
+ORD1541,2025-10-05,Customer_540,Male,59,Mumbai,Maharashtra,West,Electronics,Headphones,Boat Rockerz,5,3031,20,12124,1195,Credit Card,Express,Returned
+ORD1542,2025-08-17,Customer_541,Male,22,Kolkata,West Bengal,East,Electronics,Headphones,Boat Rockerz,1,36817,20,29454,5299,COD,Standard,Delivered
+ORD1543,2025-12-12,Customer_542,Male,29,Chandigarh,Chandigarh,North,Clothing,Men,T-Shirt,4,46887,5,178171,39882,Debit Card,Same Day,Shipped
+ORD1544,2025-09-05,Customer_543,Female,32,Mumbai,Maharashtra,West,Clothing,Kids,Jacket,1,12923,5,12277,3183,Net Banking,Same Day,Shipped
+ORD1545,2025-01-14,Customer_544,Female,21,Chandigarh,Chandigarh,North,Clothing,Men,T-Shirt,3,21314,0,63942,9651,Net Banking,Same Day,Delivered
+ORD1546,2025-09-25,Customer_545,Male,20,Mohali,Punjab,North,Furniture,Chair,Office Chair,2,47471,5,90195,15835,Net Banking,Same Day,Shipped
+ORD1547,2025-05-14,Customer_546,Male,24,Bengaluru,Karnataka,South,Furniture,Chair,Office Chair,5,24167,5,114793,23442,Credit Card,Same Day,Shipped
+ORD1548,2025-02-10,Customer_547,Female,24,Mohali,Punjab,North,Furniture,Chair,Office Chair,1,5150,5,4893,777,COD,Standard,Cancelled
+ORD1549,2025-07-22,Customer_548,Female,41,Mumbai,Maharashtra,West,Electronics,Mobile,Samsung Galaxy,4,36374,15,123672,31606,Credit Card,Same Day,Returned
+ORD1550,2025-06-23,Customer_549,Male,30,Kolkata,West Bengal,East,Electronics,Laptop,Dell Inspiron,3,44185,5,125927,15468,COD,Same Day,Shipped
+ORD1551,2025-10-10,Customer_550,Male,60,Chandigarh,Chandigarh,North,Electronics,Laptop,Dell Inspiron,2,8582,20,13731,3160,Debit Card,Express,Delivered
+ORD1552,2025-11-18,Customer_551,Female,48,Bengaluru,Karnataka,South,Electronics,Mobile,Samsung Galaxy,3,4425,10,11948,2408,Debit Card,Standard,Returned
+ORD1553,2025-04-18,Customer_552,Female,55,Kolkata,West Bengal,East,Furniture,Table,Study Table,3,8487,0,25461,2118,Net Banking,Express,Cancelled
+ORD1554,2025-01-04,Customer_553,Male,47,Kolkata,West Bengal,East,Electronics,Laptop,Dell Inspiron,4,22809,0,91236,13904,UPI,Same Day,Shipped
+ORD1555,2025-12-05,Customer_554,Female,27,Delhi,Delhi,North,Clothing,Kids,Jacket,2,37024,15,62941,7691,Debit Card,Express,Returned
+ORD1556,2025-09-06,Customer_555,Female,48,Chandigarh,Chandigarh,North,Electronics,Headphones,Boat Rockerz,4,15378,20,49210,9894,Net Banking,Same Day,Cancelled
+ORD1557,2025-12-03,Customer_556,Male,27,Mohali,Punjab,North,Furniture,Sofa,3-Seater Sofa,5,28874,10,129933,18707,COD,Same Day,Returned
+ORD1558,2025-09-23,Customer_557,Female,42,Mohali,Punjab,North,Clothing,Women,Kurti,2,37582,5,71406,19492,Net Banking,Standard,Shipped
+ORD1559,2025-09-09,Customer_558,Female,39,Chandigarh,Chandigarh,North,Furniture,Chair,Office Chair,2,46967,0,93934,21331,Debit Card,Express,Cancelled
+ORD1560,2025-06-03,Customer_559,Female,39,Delhi,Delhi,North,Electronics,Headphones,Boat Rockerz,1,44608,5,42378,3962,Net Banking,Standard,Delivered
+ORD1561,2025-05-14,Customer_560,Female,50,Delhi,Delhi,North,Furniture,Sofa,3-Seater Sofa,5,33907,10,152582,27998,Debit Card,Same Day,Delivered
+ORD1562,2025-07-07,Customer_561,Male,24,Kolkata,West Bengal,East,Electronics,Headphones,Boat Rockerz,1,29897,5,28402,5693,UPI,Standard,Shipped
+ORD1563,2025-09-06,Customer_562,Female,43,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,4,31498,20,100794,9800,UPI,Express,Cancelled
+ORD1564,2025-09-06,Customer_563,Female,57,Mumbai,Maharashtra,West,Furniture,Table,Study Table,4,17042,20,54534,9447,Debit Card,Express,Delivered
+ORD1565,2025-03-15,Customer_564,Male,34,Mumbai,Maharashtra,West,Clothing,Kids,Jacket,1,23733,15,20173,5332,COD,Same Day,Shipped
+ORD1566,2025-07-17,Customer_565,Male,58,Kolkata,West Bengal,East,Clothing,Women,Kurti,3,15501,15,39528,7132,COD,Standard,Shipped
+ORD1567,2025-11-18,Customer_566,Male,39,Chandigarh,Chandigarh,North,Furniture,Table,Study Table,2,3243,5,6162,781,Credit Card,Express,Delivered
+ORD1568,2025-02-23,Customer_567,Female,60,Bengaluru,Karnataka,South,Clothing,Men,T-Shirt,4,10686,5,40607,10170,UPI,Express,Delivered
+ORD1569,2025-08-24,Customer_568,Male,37,Mohali,Punjab,North,Electronics,Mobile,Samsung Galaxy,1,10130,5,9624,1274,UPI,Standard,Delivered
+ORD1570,2025-10-07,Customer_569,Female,21,Chandigarh,Chandigarh,North,Electronics,Mobile,Samsung Galaxy,5,10068,20,40272,7130,Debit Card,Same Day,Shipped
+ORD1571,2025-09-26,Customer_570,Female,20,Bengaluru,Karnataka,South,Furniture,Sofa,3-Seater Sofa,5,30956,15,131563,17880,Debit Card,Standard,Cancelled
+ORD1572,2025-05-13,Customer_571,Female,38,Mumbai,Maharashtra,West,Electronics,Headphones,Boat Rockerz,2,10363,5,19690,1635,Net Banking,Same Day,Returned
+ORD1573,2025-05-18,Customer_572,Male,46,Delhi,Delhi,North,Furniture,Sofa,3-Seater Sofa,2,28490,0,56980,12651,Debit Card,Standard,Delivered
+ORD1574,2025-09-10,Customer_573,Female,53,Mohali,Punjab,North,Furniture,Sofa,3-Seater Sofa,3,30481,5,86871,17490,Debit Card,Same Day,Returned
+ORD1575,2025-03-26,Customer_574,Female,46,Bengaluru,Karnataka,South,Clothing,Kids,Jacket,4,19031,15,64705,16481,Debit Card,Standard,Cancelled
+ORD1576,2025-07-02,Customer_575,Female,40,Chandigarh,Chandigarh,North,Clothing,Men,T-Shirt,3,24077,0,72231,19526,Net Banking,Express,Returned
+ORD1577,2025-09-19,Customer_576,Female,21,Mohali,Punjab,North,Electronics,Mobile,Samsung Galaxy,4,5221,10,18796,4808,UPI,Standard,Cancelled
+ORD1578,2025-04-17,Customer_577,Female,54,Chandigarh,Chandigarh,North,Furniture,Chair,Office Chair,3,45858,5,130695,13774,UPI,Express,Delivered
+ORD1579,2025-08-28,Customer_578,Female,47,Bengaluru,Karnataka,South,Furniture,Sofa,3-Seater Sofa,2,33333,15,56666,9259,Debit Card,Express,Delivered
+ORD1580,2025-05-22,Customer_579,Male,43,Bengaluru,Karnataka,South,Furniture,Sofa,3-Seater Sofa,5,42090,20,168360,27554,COD,Same Day,Delivered
+ORD1581,2025-12-03,Customer_580,Female,29,Bengaluru,Karnataka,South,Electronics,Headphones,Boat Rockerz,4,29420,0,117680,15303,Credit Card,Express,Shipped
+ORD1582,2025-01-09,Customer_581,Male,58,Bengaluru,Karnataka,South,Furniture,Chair,Office Chair,4,46965,0,187860,38706,COD,Standard,Shipped
+ORD1583,2025-08-24,Customer_582,Female,50,Chandigarh,Chandigarh,North,Electronics,Laptop,Dell Inspiron,3,28851,5,82225,19070,UPI,Express,Returned
+ORD1584,2025-05-10,Customer_583,Female,24,Delhi,Delhi,North,Furniture,Sofa,3-Seater Sofa,4,39330,0,157320,14850,Debit Card,Standard,Shipped
+ORD1585,2025-09-01,Customer_584,Male,54,Delhi,Delhi,North,Electronics,Headphones,Boat Rockerz,5,22018,15,93577,23893,Credit Card,Standard,Cancelled
+ORD1586,2025-05-01,Customer_585,Male,57,Mohali,Punjab,North,Furniture,Sofa,3-Seater Sofa,4,37675,0,150700,33813,COD,Same Day,Cancelled
+ORD1587,2025-10-04,Customer_586,Male,20,Bengaluru,Karnataka,South,Furniture,Sofa,3-Seater Sofa,2,38044,15,64675,17991,Credit Card,Standard,Delivered
+ORD1588,2025-11-11,Customer_587,Male,40,Delhi,Delhi,North,Electronics,Laptop,Dell Inspiron,3,18854,0,56562,5869,UPI,Standard,Returned
+ORD1589,2025-10-19,Customer_588,Female,21,Kolkata,West Bengal,East,Electronics,Mobile,Samsung Galaxy,5,44733,10,201299,41602,Net Banking,Express,Delivered
+ORD1590,2025-10-19,Customer_589,Female,32,Mumbai,Maharashtra,West,Clothing,Kids,Jacket,5,30051,15,127717,19449,Credit Card,Standard,Returned
+ORD1591,2025-03-28,Customer_590,Female,20,Bengaluru,Karnataka,South,Clothing,Women,Kurti,1,37045,10,33341,8909,Credit Card,Standard,Shipped
+ORD1592,2025-08-12,Customer_591,Male,54,Chandigarh,Chandigarh,North,Furniture,Sofa,3-Seater Sofa,2,26275,5,49923,6966,Debit Card,Same Day,Delivered
+ORD1593,2025-03-15,Customer_592,Male,25,Mohali,Punjab,North,Furniture,Sofa,3-Seater Sofa,2,42542,0,85084,9056,COD,Same Day,Shipped
+ORD1594,2025-11-17,Customer_593,Female,25,Chandigarh,Chandigarh,North,Clothing,Kids,Jacket,3,22072,10,59594,16623,COD,Express,Delivered
+ORD1595,2025-01-24,Customer_594,Female,36,Bengaluru,Karnataka,South,Electronics,Laptop,Dell Inspiron,3,27611,20,66266,7988,Debit Card,Same Day,Delivered
+ORD1596,2025-01-06,Customer_595,Female,59,Mohali,Punjab,North,Furniture,Chair,Office Chair,2,35264,15,59949,15252,COD,Express,Returned
+ORD1597,2025-01-03,Customer_596,Male,20,Delhi,Delhi,North,Clothing,Kids,Jacket,2,23022,0,46044,5153,Credit Card,Standard,Cancelled
+ORD1598,2025-02-14,Customer_597,Female,40,Mohali,Punjab,North,Electronics,Headphones,Boat Rockerz,1,20134,5,19127,2189,Net Banking,Same Day,Delivered
+ORD1599,2025-04-09,Customer_598,Male,46,Delhi,Delhi,North,Furniture,Chair,Office Chair,3,45788,0,137364,17072,Debit Card,Standard,Shipped
+ORD1600,2025-04-17,Customer_599,Female,57,Mohali,Punjab,North,Electronics,Laptop,Dell Inspiron,4,35004,10,126014,28807,Debit Card,Standard,Delivered
+ORD1601,2025-03-27,Customer_600,Female,55,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,1,42735,5,40598,8052,COD,Same Day,Shipped
+ORD1602,2025-05-06,Customer_601,Female,23,Chandigarh,Chandigarh,North,Electronics,Laptop,Dell Inspiron,4,16418,15,55821,9776,Net Banking,Same Day,Delivered
+ORD1603,2025-05-14,Customer_602,Female,26,Mohali,Punjab,North,Furniture,Sofa,3-Seater Sofa,3,37143,0,111429,28206,UPI,Express,Shipped
+ORD1604,2025-12-09,Customer_603,Male,19,Bengaluru,Karnataka,South,Furniture,Sofa,3-Seater Sofa,4,7401,20,23683,4040,COD,Express,Delivered
+ORD1605,2025-05-10,Customer_604,Male,53,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,3,8987,20,21569,2418,Net Banking,Express,Shipped
+ORD1606,2025-02-18,Customer_605,Female,25,Chandigarh,Chandigarh,North,Electronics,Mobile,Samsung Galaxy,3,32245,10,87062,22681,Credit Card,Express,Cancelled
+ORD1607,2025-02-27,Customer_606,Male,46,Chandigarh,Chandigarh,North,Electronics,Laptop,Dell Inspiron,2,37228,10,67010,9810,Credit Card,Express,Returned
+ORD1608,2025-08-25,Customer_607,Female,33,Mohali,Punjab,North,Clothing,Women,Kurti,1,10768,5,10230,2568,Net Banking,Standard,Returned
+ORD1609,2025-09-06,Customer_608,Male,45,Mohali,Punjab,North,Electronics,Headphones,Boat Rockerz,3,18854,10,50906,9013,UPI,Express,Cancelled
+ORD1610,2025-09-06,Customer_609,Female,40,Chandigarh,Chandigarh,North,Furniture,Chair,Office Chair,5,39325,10,176963,39834,COD,Same Day,Returned
+ORD1611,2025-04-15,Customer_610,Female,34,Delhi,Delhi,North,Furniture,Sofa,3-Seater Sofa,3,2028,10,5476,869,Debit Card,Same Day,Shipped
+ORD1612,2025-01-10,Customer_611,Female,40,Delhi,Delhi,North,Clothing,Kids,Jacket,4,9735,20,31152,5181,Credit Card,Same Day,Returned
+ORD1613,2025-10-28,Customer_612,Male,46,Bengaluru,Karnataka,South,Electronics,Headphones,Boat Rockerz,2,18563,15,31557,2724,Debit Card,Same Day,Delivered
+ORD1614,2025-07-21,Customer_613,Female,26,Mohali,Punjab,North,Furniture,Sofa,3-Seater Sofa,5,45687,15,194170,30893,Credit Card,Express,Delivered
+ORD1615,2025-10-24,Customer_614,Female,46,Mumbai,Maharashtra,West,Electronics,Laptop,Dell Inspiron,1,34091,15,28977,6012,Credit Card,Express,Cancelled
+ORD1616,2025-12-24,Customer_615,Male,39,Mumbai,Maharashtra,West,Furniture,Sofa,3-Seater Sofa,4,36227,5,137663,19856,COD,Standard,Returned
+ORD1617,2025-06-13,Customer_616,Male,25,Chandigarh,Chandigarh,North,Electronics,Laptop,Dell Inspiron,5,22042,10,99189,12201,Net Banking,Same Day,Cancelled
+ORD1618,2025-05-16,Customer_617,Male,51,Delhi,Delhi,North,Clothing,Kids,Jacket,5,34084,5,161899,26726,Debit Card,Standard,Delivered
+ORD1619,2025-09-09,Customer_618,Male,25,Mohali,Punjab,North,Electronics,Headphones,Boat Rockerz,1,10666,10,9599,1017,Debit Card,Standard,Cancelled
+ORD1620,2025-12-26,Customer_619,Male,32,Delhi,Delhi,North,Clothing,Women,Kurti,3,39020,5,111207,21905,COD,Same Day,Cancelled
+ORD1621,2025-09-30,Customer_620,Male,51,Bengaluru,Karnataka,South,Furniture,Chair,Office Chair,5,48071,15,204302,30818,UPI,Standard,Shipped
+ORD1622,2025-05-15,Customer_621,Female,41,Mohali,Punjab,North,Clothing,Men,T-Shirt,2,7644,15,12995,3215,Debit Card,Standard,Shipped
+ORD1623,2025-07-28,Customer_622,Female,23,Mohali,Punjab,North,Electronics,Headphones,Boat Rockerz,2,13201,5,25082,5724,COD,Express,Delivered
+ORD1624,2025-03-19,Customer_623,Male,45,Mohali,Punjab,North,Clothing,Men,T-Shirt,5,18201,10,81905,10365,COD,Same Day,Cancelled
+ORD1625,2025-10-23,Customer_624,Female,56,Mohali,Punjab,North,Furniture,Table,Study Table,2,27655,10,49779,12411,Debit Card,Express,Cancelled
+ORD1626,2025-03-10,Customer_625,Female,44,Chandigarh,Chandigarh,North,Furniture,Chair,Office Chair,5,34867,10,156902,32926,COD,Same Day,Returned
+ORD1627,2025-03-29,Customer_626,Male,18,Delhi,Delhi,North,Furniture,Table,Study Table,1,41955,20,33564,8632,Debit Card,Same Day,Returned
+ORD1628,2025-02-17,Customer_627,Female,30,Delhi,Delhi,North,Clothing,Kids,Jacket,1,43193,15,36714,3841,Debit Card,Same Day,Returned
+ORD1629,2025-05-06,Customer_628,Male,58,Bengaluru,Karnataka,South,Electronics,Mobile,Samsung Galaxy,1,34861,10,31375,7091,Debit Card,Express,Cancelled
+ORD1630,2025-12-12,Customer_629,Male,45,Mumbai,Maharashtra,West,Furniture,Chair,Office Chair,1,48252,10,43427,11487,Credit Card,Standard,Shipped
+ORD1631,2025-11-22,Customer_630,Male,29,Mumbai,Maharashtra,West,Furniture,Table,Study Table,2,48778,0,97556,18672,UPI,Express,Delivered
+ORD1632,2025-08-12,Customer_631,Female,31,Delhi,Delhi,North,Clothing,Kids,Jacket,5,45959,15,195326,51000,Debit Card,Standard,Delivered
+ORD1633,2025-04-28,Customer_632,Male,54,Kolkata,West Bengal,East,Furniture,Chair,Office Chair,1,10319,0,10319,2704,Net Banking,Standard,Delivered
+ORD1634,2025-05-25,Customer_633,Female,30,Mohali,Punjab,North,Clothing,Kids,Jacket,4,5325,5,20235,1987,Debit Card,Same Day,Cancelled
+ORD1635,2025-09-27,Customer_634,Female,60,Mohali,Punjab,North,Clothing,Women,Kurti,1,40653,20,32522,4394,COD,Express,Returned
+ORD1636,2025-04-01,Customer_635,Male,52,Mumbai,Maharashtra,West,Furniture,Sofa,3-Seater Sofa,3,29884,20,71722,14151,Net Banking,Same Day,Returned
+ORD1637,2025-07-01,Customer_636,Female,27,Mumbai,Maharashtra,West,Electronics,Headphones,Boat Rockerz,5,19658,15,83547,19207,Debit Card,Express,Shipped
+ORD1638,2025-10-03,Customer_637,Female,23,Bengaluru,Karnataka,South,Electronics,Headphones,Boat Rockerz,2,19566,10,35219,9411,Debit Card,Same Day,Cancelled
+ORD1639,2025-04-17,Customer_638,Male,58,Chandigarh,Chandigarh,North,Clothing,Men,T-Shirt,1,5260,0,5260,806,Debit Card,Express,Cancelled
+ORD1640,2025-12-17,Customer_639,Female,36,Delhi,Delhi,North,Clothing,Women,Kurti,5,8012,20,32048,6431,Credit Card,Express,Returned
+ORD1641,2025-10-31,Customer_640,Female,26,Mohali,Punjab,North,Clothing,Men,T-Shirt,1,22776,10,20498,2995,Debit Card,Standard,Returned
+ORD1642,2025-09-28,Customer_641,Male,52,Delhi,Delhi,North,Furniture,Table,Study Table,1,34301,10,30871,6766,Net Banking,Standard,Shipped
+ORD1643,2025-03-08,Customer_642,Male,45,Mohali,Punjab,North,Furniture,Chair,Office Chair,4,16161,0,64644,12195,Debit Card,Standard,Shipped
+ORD1644,2025-05-16,Customer_643,Male,31,Delhi,Delhi,North,Clothing,Men,T-Shirt,5,8707,10,39182,4336,Credit Card,Same Day,Delivered
+ORD1645,2025-04-23,Customer_644,Male,20,Kolkata,West Bengal,East,Clothing,Women,Kurti,3,35191,0,105573,23993,Debit Card,Same Day,Delivered
+ORD1646,2025-12-30,Customer_645,Female,37,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,2,36359,5,69082,11829,Net Banking,Express,Delivered
+ORD1647,2025-03-25,Customer_646,Male,44,Kolkata,West Bengal,East,Electronics,Mobile,Samsung Galaxy,5,27217,0,136085,12452,UPI,Express,Cancelled
+ORD1648,2025-11-04,Customer_647,Female,53,Bengaluru,Karnataka,South,Electronics,Mobile,Samsung Galaxy,2,11605,0,23210,4085,COD,Standard,Shipped
+ORD1649,2025-06-08,Customer_648,Female,24,Mohali,Punjab,North,Electronics,Mobile,Samsung Galaxy,3,40828,20,97987,24474,UPI,Same Day,Shipped
+ORD1650,2025-07-16,Customer_649,Male,49,Mohali,Punjab,North,Electronics,Headphones,Boat Rockerz,3,3247,0,9741,1208,COD,Standard,Shipped
+ORD1651,2025-02-10,Customer_650,Male,57,Kolkata,West Bengal,East,Clothing,Kids,Jacket,4,22365,5,84987,7804,UPI,Express,Returned
+ORD1652,2025-01-16,Customer_651,Male,30,Kolkata,West Bengal,East,Furniture,Table,Study Table,5,12102,20,48408,6086,COD,Standard,Returned
+ORD1653,2025-06-25,Customer_652,Female,42,Kolkata,West Bengal,East,Electronics,Mobile,Samsung Galaxy,2,18449,0,36898,5988,Debit Card,Express,Delivered
+ORD1654,2025-06-24,Customer_653,Male,48,Bengaluru,Karnataka,South,Furniture,Table,Study Table,3,11909,15,30368,7100,Credit Card,Standard,Cancelled
+ORD1655,2025-11-18,Customer_654,Male,48,Kolkata,West Bengal,East,Electronics,Laptop,Dell Inspiron,4,32437,0,129748,33793,Debit Card,Express,Shipped
+ORD1656,2025-04-11,Customer_655,Female,41,Bengaluru,Karnataka,South,Electronics,Mobile,Samsung Galaxy,4,21334,10,76802,6950,COD,Express,Cancelled
+ORD1657,2025-03-12,Customer_656,Male,32,Bengaluru,Karnataka,South,Electronics,Laptop,Dell Inspiron,3,1632,10,4406,446,Credit Card,Express,Delivered
+ORD1658,2025-09-12,Customer_657,Male,24,Kolkata,West Bengal,East,Electronics,Headphones,Boat Rockerz,3,46581,0,139743,27524,COD,Same Day,Delivered
+ORD1659,2025-02-05,Customer_658,Male,47,Bengaluru,Karnataka,South,Furniture,Table,Study Table,1,18811,15,15989,3378,Credit Card,Express,Delivered
+ORD1660,2025-01-22,Customer_659,Male,35,Mohali,Punjab,North,Electronics,Mobile,Samsung Galaxy,4,41817,0,167268,15555,Debit Card,Express,Cancelled
+ORD1661,2025-09-03,Customer_660,Male,36,Mohali,Punjab,North,Clothing,Kids,Jacket,1,34575,5,32846,6781,Net Banking,Express,Returned
+ORD1662,2025-01-06,Customer_661,Female,30,Mohali,Punjab,North,Electronics,Laptop,Dell Inspiron,3,1842,0,5526,1063,Debit Card,Express,Delivered
+ORD1663,2025-05-18,Customer_662,Female,42,Delhi,Delhi,North,Clothing,Kids,Jacket,2,33742,20,53987,7223,UPI,Express,Shipped
+ORD1664,2025-05-30,Customer_663,Male,59,Delhi,Delhi,North,Electronics,Headphones,Boat Rockerz,3,11450,15,29198,3326,Debit Card,Standard,Returned
+ORD1665,2025-10-11,Customer_664,Female,50,Bengaluru,Karnataka,South,Electronics,Headphones,Boat Rockerz,3,21596,0,64788,14347,Credit Card,Express,Returned
+ORD1666,2025-10-10,Customer_665,Female,28,Kolkata,West Bengal,East,Clothing,Women,Kurti,3,23361,5,66579,8106,Credit Card,Standard,Shipped
+ORD1667,2025-05-07,Customer_666,Female,19,Chandigarh,Chandigarh,North,Electronics,Mobile,Samsung Galaxy,5,40491,5,192332,36442,Debit Card,Standard,Delivered
+ORD1668,2025-04-22,Customer_667,Male,23,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,5,2128,10,9576,904,UPI,Standard,Shipped
+ORD1669,2025-09-11,Customer_668,Female,39,Bengaluru,Karnataka,South,Electronics,Headphones,Boat Rockerz,1,38740,5,36803,5615,Debit Card,Express,Shipped
+ORD1670,2025-02-04,Customer_669,Female,48,Delhi,Delhi,North,Clothing,Kids,Jacket,1,46003,0,46003,12112,UPI,Express,Cancelled
+ORD1671,2025-03-31,Customer_670,Male,22,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,5,37143,10,167144,17256,COD,Express,Returned
+ORD1672,2025-10-02,Customer_671,Male,60,Chandigarh,Chandigarh,North,Furniture,Chair,Office Chair,2,41033,15,69756,6408,UPI,Same Day,Returned
+ORD1673,2025-02-09,Customer_672,Female,52,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,4,3849,15,13087,1134,COD,Express,Cancelled
+ORD1674,2025-07-23,Customer_673,Male,32,Bengaluru,Karnataka,South,Electronics,Mobile,Samsung Galaxy,5,19517,20,78068,6611,Debit Card,Standard,Shipped
+ORD1675,2025-08-26,Customer_674,Female,46,Chandigarh,Chandigarh,North,Furniture,Table,Study Table,3,37989,0,113967,30343,Net Banking,Same Day,Shipped
+ORD1676,2025-09-25,Customer_675,Male,24,Bengaluru,Karnataka,South,Electronics,Laptop,Dell Inspiron,1,14169,10,12752,3079,COD,Express,Shipped
+ORD1677,2025-02-18,Customer_676,Female,29,Delhi,Delhi,North,Electronics,Headphones,Boat Rockerz,4,8868,5,33698,6839,UPI,Standard,Shipped
+ORD1678,2025-12-29,Customer_677,Male,38,Bengaluru,Karnataka,South,Clothing,Women,Kurti,4,16089,15,54703,8109,COD,Same Day,Cancelled
+ORD1679,2025-07-08,Customer_678,Male,41,Delhi,Delhi,North,Electronics,Headphones,Boat Rockerz,3,27720,20,66528,13300,Net Banking,Express,Returned
+ORD1680,2025-10-27,Customer_679,Male,33,Chandigarh,Chandigarh,North,Clothing,Kids,Jacket,2,26155,10,47079,7767,COD,Same Day,Shipped
+ORD1681,2025-10-18,Customer_680,Male,52,Chandigarh,Chandigarh,North,Furniture,Table,Study Table,1,2157,0,2157,270,Net Banking,Express,Shipped
+ORD1682,2025-06-21,Customer_681,Male,33,Mumbai,Maharashtra,West,Electronics,Laptop,Dell Inspiron,5,39974,15,169890,13593,UPI,Same Day,Returned
+ORD1683,2025-07-13,Customer_682,Female,42,Delhi,Delhi,North,Furniture,Table,Study Table,2,36292,5,68955,16374,Debit Card,Same Day,Returned
+ORD1684,2025-01-16,Customer_683,Female,46,Mohali,Punjab,North,Electronics,Mobile,Samsung Galaxy,2,10487,5,19925,4182,Net Banking,Standard,Shipped
+ORD1685,2025-05-16,Customer_684,Male,46,Mumbai,Maharashtra,West,Furniture,Table,Study Table,4,27814,0,111256,11204,Credit Card,Standard,Delivered
+ORD1686,2025-11-19,Customer_685,Male,46,Bengaluru,Karnataka,South,Clothing,Men,T-Shirt,3,22495,5,64111,6639,UPI,Same Day,Shipped
+ORD1687,2025-12-25,Customer_686,Male,47,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,3,25019,20,60046,16158,UPI,Standard,Returned
+ORD1688,2025-09-19,Customer_687,Male,35,Chandigarh,Chandigarh,North,Furniture,Chair,Office Chair,5,36858,15,156647,29167,UPI,Express,Cancelled
+ORD1689,2025-01-05,Customer_688,Female,46,Delhi,Delhi,North,Clothing,Men,T-Shirt,2,40533,15,68906,6343,Net Banking,Standard,Shipped
+ORD1690,2025-11-14,Customer_689,Male,32,Mohali,Punjab,North,Electronics,Laptop,Dell Inspiron,2,7713,10,13883,3149,Credit Card,Express,Returned
+ORD1691,2025-03-09,Customer_690,Female,42,Delhi,Delhi,North,Furniture,Chair,Office Chair,1,42864,0,42864,6758,UPI,Standard,Cancelled
+ORD1692,2025-01-15,Customer_691,Female,20,Mohali,Punjab,North,Clothing,Women,Kurti,2,15558,15,26449,2771,Credit Card,Express,Cancelled
+ORD1693,2025-12-19,Customer_692,Male,26,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,2,29235,5,55547,6675,UPI,Standard,Cancelled
+ORD1694,2025-06-04,Customer_693,Female,56,Mohali,Punjab,North,Furniture,Table,Study Table,2,28700,5,54530,9344,Credit Card,Same Day,Shipped
+ORD1695,2025-11-01,Customer_694,Male,19,Mumbai,Maharashtra,West,Electronics,Headphones,Boat Rockerz,5,32863,0,164315,39370,Debit Card,Standard,Cancelled
+ORD1696,2025-03-02,Customer_695,Female,56,Kolkata,West Bengal,East,Furniture,Table,Study Table,1,2094,5,1989,264,Debit Card,Same Day,Cancelled
+ORD1697,2025-07-24,Customer_696,Female,47,Mohali,Punjab,North,Electronics,Mobile,Samsung Galaxy,5,15841,0,79205,13778,Net Banking,Same Day,Shipped
+ORD1698,2025-06-25,Customer_697,Female,53,Kolkata,West Bengal,East,Clothing,Kids,Jacket,5,46906,10,211077,29608,COD,Express,Cancelled
+ORD1699,2025-12-20,Customer_698,Male,46,Kolkata,West Bengal,East,Clothing,Men,T-Shirt,2,1458,15,2479,631,Debit Card,Express,Cancelled
+ORD1700,2025-10-25,Customer_699,Male,44,Chandigarh,Chandigarh,North,Clothing,Women,Kurti,2,22814,10,41065,6147,COD,Same Day,Shipped
+ORD1701,2025-10-22,Customer_700,Male,23,Delhi,Delhi,North,Clothing,Kids,Jacket,2,46446,5,88247,9308,Debit Card,Same Day,Cancelled
+ORD1702,2025-06-21,Customer_701,Female,41,Chandigarh,Chandigarh,North,Electronics,Headphones,Boat Rockerz,5,11407,15,48480,9871,Debit Card,Express,Shipped
+ORD1703,2025-06-21,Customer_702,Female,44,Chandigarh,Chandigarh,North,Clothing,Men,T-Shirt,3,25557,10,69004,18917,COD,Same Day,Returned
+ORD1704,2025-05-27,Customer_703,Female,24,Mohali,Punjab,North,Furniture,Sofa,3-Seater Sofa,2,7991,20,12786,3510,Credit Card,Standard,Returned
+ORD1705,2025-12-31,Customer_704,Male,55,Chandigarh,Chandigarh,North,Electronics,Mobile,Samsung Galaxy,4,3120,5,11856,1861,Net Banking,Express,Returned
+ORD1706,2025-08-02,Customer_705,Male,39,Kolkata,West Bengal,East,Furniture,Sofa,3-Seater Sofa,1,44512,5,42286,3713,Debit Card,Same Day,Shipped
+ORD1707,2025-04-27,Customer_706,Female,39,Mohali,Punjab,North,Furniture,Chair,Office Chair,5,9979,5,47400,8819,Credit Card,Same Day,Shipped
+ORD1708,2025-01-30,Customer_707,Male,28,Mohali,Punjab,North,Clothing,Kids,Jacket,4,33051,0,132204,31210,Debit Card,Same Day,Delivered
+ORD1709,2025-08-12,Customer_708,Female,53,Mumbai,Maharashtra,West,Clothing,Kids,Jacket,2,41657,10,74983,12299,UPI,Same Day,Cancelled
+ORD1710,2025-09-19,Customer_709,Female,29,Delhi,Delhi,North,Clothing,Kids,Jacket,3,22794,10,61544,16676,UPI,Same Day,Delivered
+ORD1711,2025-07-12,Customer_710,Female,39,Kolkata,West Bengal,East,Electronics,Laptop,Dell Inspiron,5,17935,5,85191,8305,COD,Same Day,Delivered
+ORD1712,2025-09-18,Customer_711,Female,25,Delhi,Delhi,North,Furniture,Sofa,3-Seater Sofa,2,44630,5,84797,16740,COD,Standard,Delivered
+ORD1713,2025-06-17,Customer_712,Female,38,Mohali,Punjab,North,Clothing,Women,Kurti,1,11466,15,9746,2485,Debit Card,Express,Returned
+ORD1714,2025-08-25,Customer_713,Female,29,Delhi,Delhi,North,Clothing,Kids,Jacket,3,44397,5,126531,31399,Net Banking,Express,Cancelled
+ORD1715,2025-06-14,Customer_714,Female,22,Delhi,Delhi,North,Furniture,Table,Study Table,4,8914,10,32090,7072,COD,Express,Returned
+ORD1716,2025-12-01,Customer_715,Male,58,Mumbai,Maharashtra,West,Electronics,Headphones,Boat Rockerz,3,26267,20,63041,11862,Net Banking,Standard,Shipped
+ORD1717,2025-06-13,Customer_716,Male,19,Delhi,Delhi,North,Clothing,Men,T-Shirt,5,35497,10,159737,21562,Net Banking,Standard,Shipped
+ORD1718,2025-01-08,Customer_717,Female,54,Mumbai,Maharashtra,West,Electronics,Headphones,Boat Rockerz,4,13209,20,42269,5481,COD,Same Day,Returned
+ORD1719,2025-10-21,Customer_718,Male,49,Chandigarh,Chandigarh,North,Clothing,Women,Kurti,1,1981,15,1684,461,UPI,Same Day,Returned
+ORD1720,2025-10-20,Customer_719,Female,29,Mohali,Punjab,North,Furniture,Sofa,3-Seater Sofa,2,46770,15,79509,8765,Net Banking,Standard,Shipped
+ORD1721,2025-08-25,Customer_720,Female,51,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,4,22532,10,81115,15091,Net Banking,Express,Returned
+ORD1722,2025-10-15,Customer_721,Female,24,Chandigarh,Chandigarh,North,Furniture,Table,Study Table,4,43424,5,165011,16275,UPI,Same Day,Cancelled
+ORD1723,2025-09-01,Customer_722,Female,29,Mumbai,Maharashtra,West,Furniture,Table,Study Table,4,31958,10,115049,24866,COD,Standard,Delivered
+ORD1724,2025-10-30,Customer_723,Male,27,Mumbai,Maharashtra,West,Clothing,Kids,Jacket,4,34005,20,108816,15782,UPI,Standard,Cancelled
+ORD1725,2025-12-30,Customer_724,Male,57,Delhi,Delhi,North,Electronics,Headphones,Boat Rockerz,1,45448,0,45448,5633,COD,Same Day,Delivered
+ORD1726,2025-01-03,Customer_725,Female,28,Mohali,Punjab,North,Electronics,Laptop,Dell Inspiron,3,25444,20,61066,15288,Debit Card,Standard,Cancelled
+ORD1727,2025-01-06,Customer_726,Female,48,Mumbai,Maharashtra,West,Furniture,Chair,Office Chair,3,7473,20,17935,4047,COD,Standard,Shipped
+ORD1728,2025-03-10,Customer_727,Male,53,Kolkata,West Bengal,East,Furniture,Sofa,3-Seater Sofa,4,15505,0,62020,12848,Debit Card,Express,Returned
+ORD1729,2025-01-02,Customer_728,Male,31,Delhi,Delhi,North,Furniture,Table,Study Table,2,15388,0,30776,3600,Debit Card,Standard,Cancelled
+ORD1730,2025-11-12,Customer_729,Female,42,Mohali,Punjab,North,Furniture,Table,Study Table,3,21319,0,63957,9698,Debit Card,Same Day,Delivered
+ORD1731,2025-07-01,Customer_730,Male,42,Kolkata,West Bengal,East,Electronics,Headphones,Boat Rockerz,1,24499,10,22049,2904,UPI,Same Day,Returned
+ORD1732,2025-11-03,Customer_731,Female,52,Bengaluru,Karnataka,South,Clothing,Kids,Jacket,1,41861,15,35582,3331,COD,Standard,Cancelled
+ORD1733,2025-01-14,Customer_732,Male,28,Kolkata,West Bengal,East,Clothing,Women,Kurti,2,26144,10,47059,8770,Debit Card,Same Day,Shipped
+ORD1734,2025-12-03,Customer_733,Female,45,Chandigarh,Chandigarh,North,Electronics,Headphones,Boat Rockerz,4,36103,5,137191,23530,UPI,Express,Shipped
+ORD1735,2025-05-22,Customer_734,Male,58,Kolkata,West Bengal,East,Clothing,Kids,Jacket,5,1774,0,8870,1610,COD,Same Day,Cancelled
+ORD1736,2025-05-31,Customer_735,Female,26,Kolkata,West Bengal,East,Furniture,Chair,Office Chair,1,44447,10,40002,9903,Credit Card,Standard,Delivered
+ORD1737,2025-06-30,Customer_736,Female,31,Kolkata,West Bengal,East,Furniture,Sofa,3-Seater Sofa,3,26204,5,74681,10124,COD,Standard,Cancelled
+ORD1738,2025-12-02,Customer_737,Female,36,Delhi,Delhi,North,Clothing,Women,Kurti,3,20442,20,49061,7521,Debit Card,Same Day,Cancelled
+ORD1739,2025-07-11,Customer_738,Female,50,Bengaluru,Karnataka,South,Furniture,Table,Study Table,1,49478,0,49478,7667,Credit Card,Express,Delivered
+ORD1740,2025-06-11,Customer_739,Female,54,Kolkata,West Bengal,East,Electronics,Headphones,Boat Rockerz,5,29399,0,146995,17224,Debit Card,Same Day,Cancelled
+ORD1741,2025-07-01,Customer_740,Male,34,Mohali,Punjab,North,Clothing,Men,T-Shirt,4,3573,5,13577,2812,UPI,Standard,Delivered
+ORD1742,2025-07-04,Customer_741,Female,46,Mumbai,Maharashtra,West,Furniture,Chair,Office Chair,5,38649,10,173921,22587,Debit Card,Express,Delivered
+ORD1743,2025-09-28,Customer_742,Female,30,Mumbai,Maharashtra,West,Furniture,Table,Study Table,3,1016,20,2438,445,Debit Card,Standard,Returned
+ORD1744,2025-11-07,Customer_743,Female,51,Chandigarh,Chandigarh,North,Electronics,Mobile,Samsung Galaxy,5,22411,10,100850,10168,UPI,Same Day,Returned
+ORD1745,2025-01-18,Customer_744,Female,28,Delhi,Delhi,North,Clothing,Women,Kurti,2,24221,0,48442,7281,Credit Card,Same Day,Delivered
+ORD1746,2025-06-17,Customer_745,Female,18,Delhi,Delhi,North,Furniture,Sofa,3-Seater Sofa,4,5504,20,17613,2200,COD,Express,Shipped
+ORD1747,2025-02-25,Customer_746,Male,21,Mumbai,Maharashtra,West,Clothing,Kids,Jacket,5,17485,20,69940,18829,Debit Card,Express,Shipped
+ORD1748,2025-02-02,Customer_747,Male,44,Mumbai,Maharashtra,West,Furniture,Table,Study Table,1,46427,0,46427,8013,Net Banking,Standard,Delivered
+ORD1749,2025-01-19,Customer_748,Male,47,Kolkata,West Bengal,East,Clothing,Men,T-Shirt,5,31643,20,126572,23071,Credit Card,Same Day,Shipped
+ORD1750,2025-04-10,Customer_749,Male,27,Delhi,Delhi,North,Clothing,Men,T-Shirt,1,49741,5,47254,5153,UPI,Express,Cancelled
+ORD1751,2025-10-12,Customer_750,Male,29,Mohali,Punjab,North,Electronics,Laptop,Dell Inspiron,3,5172,5,14740,2534,Credit Card,Express,Delivered
+ORD1752,2025-12-26,Customer_751,Female,55,Bengaluru,Karnataka,South,Furniture,Table,Study Table,5,38083,20,152332,27345,COD,Standard,Delivered
+ORD1753,2025-07-28,Customer_752,Male,54,Bengaluru,Karnataka,South,Electronics,Laptop,Dell Inspiron,4,34930,0,139720,24191,Net Banking,Same Day,Shipped
+ORD1754,2025-11-04,Customer_753,Male,57,Delhi,Delhi,North,Clothing,Kids,Jacket,5,5744,5,27284,5305,Net Banking,Same Day,Shipped
+ORD1755,2025-11-20,Customer_754,Female,24,Mohali,Punjab,North,Furniture,Sofa,3-Seater Sofa,1,20583,10,18525,3209,Credit Card,Same Day,Returned
+ORD1756,2025-02-28,Customer_755,Male,32,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,5,16166,15,68706,8302,UPI,Same Day,Cancelled
+ORD1757,2025-06-26,Customer_756,Female,23,Kolkata,West Bengal,East,Furniture,Table,Study Table,5,10316,15,43843,8574,Debit Card,Express,Shipped
+ORD1758,2025-07-23,Customer_757,Female,49,Chandigarh,Chandigarh,North,Clothing,Kids,Jacket,4,48570,5,184566,17140,COD,Express,Cancelled
+ORD1759,2025-09-02,Customer_758,Male,56,Bengaluru,Karnataka,South,Electronics,Mobile,Samsung Galaxy,4,2356,15,8010,1451,Debit Card,Same Day,Returned
+ORD1760,2025-09-17,Customer_759,Female,31,Mumbai,Maharashtra,West,Electronics,Mobile,Samsung Galaxy,1,21391,5,20321,5222,UPI,Same Day,Delivered
+ORD1761,2025-10-13,Customer_760,Female,43,Mohali,Punjab,North,Clothing,Men,T-Shirt,3,39819,0,119457,33199,Debit Card,Same Day,Delivered
+ORD1762,2025-07-10,Customer_761,Female,28,Delhi,Delhi,North,Furniture,Sofa,3-Seater Sofa,4,6315,0,25260,3737,Credit Card,Standard,Returned
+ORD1763,2025-03-11,Customer_762,Male,51,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,1,48980,0,48980,12881,Net Banking,Standard,Cancelled
+ORD1764,2025-06-20,Customer_763,Male,39,Delhi,Delhi,North,Furniture,Sofa,3-Seater Sofa,5,14720,5,69920,12205,Net Banking,Standard,Cancelled
+ORD1765,2025-03-28,Customer_764,Male,26,Delhi,Delhi,North,Clothing,Women,Kurti,1,21338,20,17070,3038,UPI,Express,Cancelled
+ORD1766,2025-11-03,Customer_765,Male,31,Delhi,Delhi,North,Clothing,Women,Kurti,3,46221,15,117864,13499,Debit Card,Same Day,Delivered
+ORD1767,2025-01-01,Customer_766,Female,22,Delhi,Delhi,North,Furniture,Chair,Office Chair,5,22703,0,113515,12461,COD,Standard,Shipped
+ORD1768,2025-09-19,Customer_767,Female,60,Bengaluru,Karnataka,South,Furniture,Table,Study Table,1,16701,5,15866,3067,COD,Same Day,Cancelled
+ORD1769,2025-06-05,Customer_768,Male,31,Mumbai,Maharashtra,West,Clothing,Women,Kurti,4,28476,5,108209,26010,UPI,Express,Shipped
+ORD1770,2025-11-07,Customer_769,Female,55,Bengaluru,Karnataka,South,Furniture,Table,Study Table,5,38223,0,191115,17670,Debit Card,Standard,Cancelled
+ORD1771,2025-04-16,Customer_770,Female,20,Chandigarh,Chandigarh,North,Furniture,Sofa,3-Seater Sofa,4,39574,10,142466,11962,Debit Card,Standard,Returned
+ORD1772,2025-07-20,Customer_771,Female,36,Delhi,Delhi,North,Clothing,Women,Kurti,3,25735,0,77205,6922,Net Banking,Standard,Returned
+ORD1773,2025-11-03,Customer_772,Male,18,Chandigarh,Chandigarh,North,Clothing,Kids,Jacket,5,33916,5,161101,38698,Net Banking,Same Day,Shipped
+ORD1774,2025-02-22,Customer_773,Female,59,Kolkata,West Bengal,East,Clothing,Kids,Jacket,4,40768,15,138611,32457,COD,Same Day,Shipped
+ORD1775,2025-11-29,Customer_774,Female,24,Delhi,Delhi,North,Furniture,Sofa,3-Seater Sofa,4,49270,15,167518,14240,UPI,Express,Delivered
+ORD1776,2025-12-12,Customer_775,Male,49,Bengaluru,Karnataka,South,Furniture,Table,Study Table,4,10465,5,39767,10932,COD,Same Day,Shipped
+ORD1777,2025-01-28,Customer_776,Female,37,Bengaluru,Karnataka,South,Clothing,Women,Kurti,1,15059,15,12800,2627,COD,Standard,Delivered
+ORD1778,2025-10-03,Customer_777,Male,25,Chandigarh,Chandigarh,North,Clothing,Kids,Jacket,1,30045,15,25538,6326,Debit Card,Express,Returned
+ORD1779,2025-03-21,Customer_778,Female,46,Chandigarh,Chandigarh,North,Furniture,Sofa,3-Seater Sofa,1,44294,5,42079,9189,UPI,Standard,Returned
+ORD1780,2025-12-15,Customer_779,Female,39,Delhi,Delhi,North,Electronics,Laptop,Dell Inspiron,3,12539,15,31974,7661,Credit Card,Express,Cancelled
+ORD1781,2025-07-06,Customer_780,Male,25,Kolkata,West Bengal,East,Electronics,Mobile,Samsung Galaxy,3,6415,15,16358,2055,Net Banking,Express,Delivered
+ORD1782,2025-10-26,Customer_781,Male,40,Delhi,Delhi,North,Electronics,Laptop,Dell Inspiron,3,14091,10,38046,10028,Debit Card,Express,Shipped
+ORD1783,2025-10-21,Customer_782,Male,48,Kolkata,West Bengal,East,Clothing,Men,T-Shirt,2,28978,15,49263,10618,COD,Standard,Delivered
+ORD1784,2025-03-25,Customer_783,Male,34,Chandigarh,Chandigarh,North,Electronics,Laptop,Dell Inspiron,1,41258,10,37132,7255,COD,Express,Returned
+ORD1785,2025-08-14,Customer_784,Female,44,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,5,31894,0,159470,34289,Debit Card,Standard,Delivered
+ORD1786,2025-05-24,Customer_785,Female,25,Delhi,Delhi,North,Clothing,Women,Kurti,2,7586,10,13655,3603,Net Banking,Same Day,Delivered
+ORD1787,2025-06-09,Customer_786,Male,21,Kolkata,West Bengal,East,Furniture,Table,Study Table,2,15988,10,28778,3758,Net Banking,Standard,Shipped
+ORD1788,2025-01-22,Customer_787,Male,21,Mumbai,Maharashtra,West,Electronics,Headphones,Boat Rockerz,3,14407,20,34577,9263,COD,Same Day,Delivered
+ORD1789,2025-06-30,Customer_788,Female,60,Kolkata,West Bengal,East,Furniture,Table,Study Table,1,44725,0,44725,7379,COD,Express,Delivered
+ORD1790,2025-03-09,Customer_789,Male,38,Chandigarh,Chandigarh,North,Furniture,Sofa,3-Seater Sofa,3,46881,20,112514,18286,Debit Card,Express,Shipped
+ORD1791,2025-09-28,Customer_790,Male,50,Mohali,Punjab,North,Furniture,Sofa,3-Seater Sofa,1,16540,20,13232,3286,Credit Card,Standard,Returned
+ORD1792,2025-02-13,Customer_791,Female,56,Delhi,Delhi,North,Electronics,Laptop,Dell Inspiron,1,20414,10,18373,2597,Net Banking,Standard,Shipped
+ORD1793,2025-10-10,Customer_792,Female,24,Delhi,Delhi,North,Clothing,Men,T-Shirt,5,10553,15,44850,4724,Debit Card,Express,Cancelled
+ORD1794,2025-07-04,Customer_793,Male,37,Kolkata,West Bengal,East,Electronics,Headphones,Boat Rockerz,4,43961,15,149467,12658,UPI,Express,Returned
+ORD1795,2025-09-19,Customer_794,Female,46,Bengaluru,Karnataka,South,Clothing,Men,T-Shirt,1,1644,15,1397,217,COD,Same Day,Delivered
+ORD1796,2025-01-03,Customer_795,Male,57,Delhi,Delhi,North,Clothing,Men,T-Shirt,4,1857,20,5942,1074,UPI,Same Day,Cancelled
+ORD1797,2025-11-04,Customer_796,Female,27,Chandigarh,Chandigarh,North,Electronics,Mobile,Samsung Galaxy,2,49684,15,84463,15983,Credit Card,Standard,Cancelled
+ORD1798,2025-07-28,Customer_797,Female,54,Bengaluru,Karnataka,South,Electronics,Mobile,Samsung Galaxy,1,48754,5,46316,11747,UPI,Standard,Returned
+ORD1799,2025-12-13,Customer_798,Female,18,Delhi,Delhi,North,Furniture,Sofa,3-Seater Sofa,2,28685,0,57370,15134,COD,Same Day,Cancelled
+ORD1800,2025-10-18,Customer_799,Male,30,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,3,31338,15,79912,19018,Credit Card,Standard,Cancelled
+ORD1801,2025-02-28,Customer_800,Female,35,Chandigarh,Chandigarh,North,Clothing,Men,T-Shirt,4,37055,15,125987,32160,Credit Card,Same Day,Cancelled
+ORD1802,2025-09-20,Customer_801,Male,44,Delhi,Delhi,North,Clothing,Men,T-Shirt,2,35881,5,68174,6219,Debit Card,Same Day,Delivered
+ORD1803,2025-11-23,Customer_802,Male,46,Mumbai,Maharashtra,West,Electronics,Laptop,Dell Inspiron,1,36296,10,32666,9057,Net Banking,Express,Delivered
+ORD1804,2025-09-30,Customer_803,Male,20,Mohali,Punjab,North,Clothing,Men,T-Shirt,4,21390,10,77004,7776,UPI,Express,Cancelled
+ORD1805,2025-08-19,Customer_804,Female,39,Mohali,Punjab,North,Furniture,Table,Study Table,3,33006,0,99018,26785,UPI,Express,Cancelled
+ORD1806,2025-12-05,Customer_805,Female,52,Chandigarh,Chandigarh,North,Furniture,Chair,Office Chair,4,48351,10,174064,30902,Net Banking,Same Day,Shipped
+ORD1807,2025-06-20,Customer_806,Male,55,Chandigarh,Chandigarh,North,Furniture,Table,Study Table,1,48174,5,45765,6641,Credit Card,Express,Cancelled
+ORD1808,2025-10-08,Customer_807,Male,58,Bengaluru,Karnataka,South,Furniture,Table,Study Table,1,40271,20,32217,5827,Credit Card,Standard,Cancelled
+ORD1809,2025-08-15,Customer_808,Male,45,Chandigarh,Chandigarh,North,Clothing,Men,T-Shirt,5,40055,10,180248,22947,Credit Card,Standard,Returned
+ORD1810,2025-01-19,Customer_809,Male,46,Chandigarh,Chandigarh,North,Furniture,Chair,Office Chair,4,971,0,3884,578,COD,Express,Shipped
+ORD1811,2025-10-28,Customer_810,Male,30,Bengaluru,Karnataka,South,Electronics,Laptop,Dell Inspiron,4,22642,15,76983,6219,Net Banking,Express,Delivered
+ORD1812,2025-09-12,Customer_811,Male,54,Delhi,Delhi,North,Furniture,Chair,Office Chair,4,25919,5,98492,12021,UPI,Same Day,Returned
+ORD1813,2025-09-27,Customer_812,Male,49,Delhi,Delhi,North,Clothing,Women,Kurti,2,12537,5,23820,4233,UPI,Express,Cancelled
+ORD1814,2025-03-05,Customer_813,Male,18,Mohali,Punjab,North,Electronics,Laptop,Dell Inspiron,3,39541,0,118623,29172,Net Banking,Same Day,Returned
+ORD1815,2025-06-10,Customer_814,Male,48,Mumbai,Maharashtra,West,Clothing,Women,Kurti,3,13579,10,36663,8330,Debit Card,Standard,Delivered
+ORD1816,2025-07-04,Customer_815,Male,33,Mumbai,Maharashtra,West,Electronics,Mobile,Samsung Galaxy,4,17676,5,67169,6683,UPI,Same Day,Delivered
+ORD1817,2025-05-01,Customer_816,Female,32,Mumbai,Maharashtra,West,Furniture,Table,Study Table,1,4531,5,4304,1184,COD,Express,Delivered
+ORD1818,2025-05-08,Customer_817,Male,46,Mumbai,Maharashtra,West,Clothing,Women,Kurti,4,34891,5,132586,23347,UPI,Same Day,Shipped
+ORD1819,2025-07-05,Customer_818,Male,25,Delhi,Delhi,North,Electronics,Headphones,Boat Rockerz,5,28118,5,133561,12684,COD,Same Day,Shipped
+ORD1820,2025-07-13,Customer_819,Male,52,Mohali,Punjab,North,Clothing,Kids,Jacket,2,42167,0,84334,13900,Debit Card,Standard,Returned
+ORD1821,2025-07-08,Customer_820,Male,38,Delhi,Delhi,North,Electronics,Headphones,Boat Rockerz,2,21487,0,42974,8271,COD,Standard,Cancelled
+ORD1822,2025-11-26,Customer_821,Female,21,Bengaluru,Karnataka,South,Clothing,Men,T-Shirt,5,38713,10,174209,31828,COD,Same Day,Returned
+ORD1823,2025-09-09,Customer_822,Male,28,Mumbai,Maharashtra,West,Clothing,Kids,Jacket,2,39219,5,74516,7323,Net Banking,Same Day,Cancelled
+ORD1824,2025-06-18,Customer_823,Female,18,Kolkata,West Bengal,East,Furniture,Table,Study Table,2,33860,15,57562,14577,Debit Card,Express,Delivered
+ORD1825,2025-08-04,Customer_824,Female,58,Chandigarh,Chandigarh,North,Electronics,Mobile,Samsung Galaxy,5,20276,5,96311,22773,Credit Card,Express,Returned
+ORD1826,2025-03-30,Customer_825,Male,18,Kolkata,West Bengal,East,Furniture,Sofa,3-Seater Sofa,4,5636,5,21417,5845,Credit Card,Same Day,Delivered
+ORD1827,2025-05-26,Customer_826,Male,54,Mohali,Punjab,North,Clothing,Women,Kurti,5,26252,15,111571,30436,COD,Express,Returned
+ORD1828,2025-05-24,Customer_827,Female,38,Delhi,Delhi,North,Clothing,Men,T-Shirt,5,6644,20,26576,5490,COD,Standard,Shipped
+ORD1829,2025-05-20,Customer_828,Female,26,Kolkata,West Bengal,East,Clothing,Women,Kurti,1,27834,5,26442,6015,Credit Card,Express,Delivered
+ORD1830,2025-11-15,Customer_829,Female,50,Bengaluru,Karnataka,South,Electronics,Laptop,Dell Inspiron,2,49829,10,89692,10461,Credit Card,Same Day,Delivered
+ORD1831,2025-09-15,Customer_830,Female,33,Chandigarh,Chandigarh,North,Electronics,Laptop,Dell Inspiron,2,22850,5,43415,11042,Credit Card,Express,Returned
+ORD1832,2025-09-28,Customer_831,Female,41,Chandigarh,Chandigarh,North,Furniture,Table,Study Table,2,36376,5,69114,16257,Credit Card,Express,Delivered
+ORD1833,2025-07-08,Customer_832,Male,37,Bengaluru,Karnataka,South,Furniture,Table,Study Table,5,45984,0,229920,26321,Debit Card,Standard,Delivered
+ORD1834,2025-10-21,Customer_833,Male,51,Chandigarh,Chandigarh,North,Furniture,Table,Study Table,5,7468,0,37340,5941,Net Banking,Standard,Delivered
+ORD1835,2025-05-31,Customer_834,Male,27,Chandigarh,Chandigarh,North,Electronics,Laptop,Dell Inspiron,5,13166,5,62539,6543,Net Banking,Express,Shipped
+ORD1836,2025-11-27,Customer_835,Male,38,Mumbai,Maharashtra,West,Furniture,Sofa,3-Seater Sofa,4,3740,15,12716,3237,COD,Standard,Returned
+ORD1837,2025-07-28,Customer_836,Male,33,Mohali,Punjab,North,Electronics,Laptop,Dell Inspiron,5,27581,10,124115,24725,Debit Card,Express,Returned
+ORD1838,2025-01-28,Customer_837,Male,41,Kolkata,West Bengal,East,Clothing,Men,T-Shirt,3,8031,20,19274,3105,Net Banking,Standard,Shipped
+ORD1839,2025-01-30,Customer_838,Male,50,Mumbai,Maharashtra,West,Clothing,Women,Kurti,3,37122,20,89093,10795,Net Banking,Standard,Delivered
+ORD1840,2025-06-12,Customer_839,Female,48,Delhi,Delhi,North,Electronics,Laptop,Dell Inspiron,2,24744,0,49488,12788,COD,Express,Returned
+ORD1841,2025-09-09,Customer_840,Female,50,Mumbai,Maharashtra,West,Electronics,Headphones,Boat Rockerz,3,25428,10,68656,6942,Debit Card,Same Day,Cancelled
+ORD1842,2025-04-29,Customer_841,Male,45,Mohali,Punjab,North,Furniture,Table,Study Table,5,25288,15,107474,21461,UPI,Same Day,Delivered
+ORD1843,2025-03-10,Customer_842,Male,41,Chandigarh,Chandigarh,North,Electronics,Mobile,Samsung Galaxy,5,37427,5,177778,44766,Debit Card,Express,Shipped
+ORD1844,2025-02-10,Customer_843,Female,52,Delhi,Delhi,North,Furniture,Chair,Office Chair,2,40354,20,64566,7939,UPI,Same Day,Cancelled
+ORD1845,2025-09-14,Customer_844,Male,53,Kolkata,West Bengal,East,Clothing,Kids,Jacket,5,10769,0,53845,10793,UPI,Express,Shipped
+ORD1846,2025-06-26,Customer_845,Female,48,Mohali,Punjab,North,Clothing,Women,Kurti,3,40924,0,122772,30452,UPI,Same Day,Delivered
+ORD1847,2025-04-13,Customer_846,Female,52,Chandigarh,Chandigarh,North,Furniture,Chair,Office Chair,1,15351,20,12281,2158,UPI,Standard,Cancelled
+ORD1848,2025-04-28,Customer_847,Male,57,Delhi,Delhi,North,Furniture,Table,Study Table,1,25492,15,21668,3373,Credit Card,Standard,Shipped
+ORD1849,2025-08-17,Customer_848,Male,46,Bengaluru,Karnataka,South,Furniture,Table,Study Table,5,4705,0,23525,4132,Net Banking,Standard,Returned
+ORD1850,2025-09-25,Customer_849,Male,50,Bengaluru,Karnataka,South,Electronics,Laptop,Dell Inspiron,1,4215,0,4215,404,Net Banking,Express,Shipped
+ORD1851,2025-11-22,Customer_850,Female,52,Bengaluru,Karnataka,South,Furniture,Table,Study Table,4,28421,5,108000,15692,Debit Card,Standard,Delivered
+ORD1852,2025-04-07,Customer_851,Female,57,Kolkata,West Bengal,East,Clothing,Kids,Jacket,1,33953,0,33953,6887,Credit Card,Express,Shipped
+ORD1853,2025-10-04,Customer_852,Male,42,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,2,22653,20,36245,7472,Net Banking,Same Day,Cancelled
+ORD1854,2025-08-26,Customer_853,Female,60,Bengaluru,Karnataka,South,Electronics,Laptop,Dell Inspiron,2,37717,20,60347,8946,Credit Card,Same Day,Returned
+ORD1855,2025-10-10,Customer_854,Female,32,Mohali,Punjab,North,Furniture,Sofa,3-Seater Sofa,5,37012,20,148048,23819,UPI,Express,Cancelled
+ORD1856,2025-12-01,Customer_855,Male,59,Bengaluru,Karnataka,South,Furniture,Chair,Office Chair,1,15902,5,15107,2101,UPI,Same Day,Shipped
+ORD1857,2025-02-04,Customer_856,Female,42,Kolkata,West Bengal,East,Electronics,Headphones,Boat Rockerz,5,36383,20,145532,19749,Credit Card,Same Day,Cancelled
+ORD1858,2025-05-24,Customer_857,Male,22,Chandigarh,Chandigarh,North,Clothing,Men,T-Shirt,3,30314,5,86395,9252,COD,Standard,Shipped
+ORD1859,2025-01-25,Customer_858,Female,56,Bengaluru,Karnataka,South,Furniture,Chair,Office Chair,1,49437,5,46965,6743,UPI,Express,Shipped
+ORD1860,2025-10-10,Customer_859,Female,51,Chandigarh,Chandigarh,North,Furniture,Table,Study Table,5,872,5,4142,459,COD,Express,Delivered
+ORD1861,2025-01-15,Customer_860,Male,53,Bengaluru,Karnataka,South,Furniture,Table,Study Table,2,12935,0,25870,5385,Credit Card,Same Day,Shipped
+ORD1862,2025-02-17,Customer_861,Female,32,Kolkata,West Bengal,East,Electronics,Mobile,Samsung Galaxy,1,21126,10,19013,4991,UPI,Same Day,Returned
+ORD1863,2025-11-11,Customer_862,Male,42,Kolkata,West Bengal,East,Electronics,Laptop,Dell Inspiron,5,29320,5,139270,22926,Credit Card,Standard,Cancelled
+ORD1864,2025-04-01,Customer_863,Male,60,Delhi,Delhi,North,Furniture,Sofa,3-Seater Sofa,4,28386,10,102190,21294,COD,Express,Cancelled
+ORD1865,2025-11-05,Customer_864,Male,28,Bengaluru,Karnataka,South,Clothing,Kids,Jacket,5,33367,20,133468,15050,COD,Standard,Shipped
+ORD1866,2025-05-08,Customer_865,Male,33,Bengaluru,Karnataka,South,Clothing,Women,Kurti,5,49881,20,199524,43747,UPI,Express,Delivered
+ORD1867,2025-05-24,Customer_866,Female,34,Mohali,Punjab,North,Furniture,Table,Study Table,3,46983,0,140949,24185,Net Banking,Same Day,Delivered
+ORD1868,2025-09-29,Customer_867,Male,59,Bengaluru,Karnataka,South,Furniture,Table,Study Table,3,39645,15,101095,26943,Net Banking,Standard,Delivered
+ORD1869,2025-09-16,Customer_868,Male,55,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,3,10036,0,30108,3714,Net Banking,Standard,Shipped
+ORD1870,2025-06-29,Customer_869,Female,51,Chandigarh,Chandigarh,North,Furniture,Table,Study Table,3,5026,5,14324,2165,UPI,Same Day,Cancelled
+ORD1871,2025-09-03,Customer_870,Male,27,Bengaluru,Karnataka,South,Furniture,Sofa,3-Seater Sofa,3,25301,15,64518,7663,Credit Card,Express,Returned
+ORD1872,2025-07-13,Customer_871,Female,57,Chandigarh,Chandigarh,North,Electronics,Laptop,Dell Inspiron,3,40543,5,115548,24195,Net Banking,Standard,Returned
+ORD1873,2025-06-30,Customer_872,Male,45,Bengaluru,Karnataka,South,Clothing,Kids,Jacket,5,19536,5,92796,14064,Debit Card,Same Day,Cancelled
+ORD1874,2025-01-08,Customer_873,Male,44,Mumbai,Maharashtra,West,Furniture,Sofa,3-Seater Sofa,5,10837,10,48767,9748,Net Banking,Same Day,Delivered
+ORD1875,2025-12-16,Customer_874,Female,59,Kolkata,West Bengal,East,Furniture,Chair,Office Chair,3,17879,15,45591,5333,Debit Card,Same Day,Delivered
+ORD1876,2025-11-06,Customer_875,Male,18,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,1,25251,10,22726,4372,Net Banking,Express,Returned
+ORD1877,2025-03-15,Customer_876,Male,22,Mumbai,Maharashtra,West,Furniture,Sofa,3-Seater Sofa,4,22804,5,86655,10488,Credit Card,Express,Cancelled
+ORD1878,2025-01-03,Customer_877,Male,23,Chandigarh,Chandigarh,North,Clothing,Women,Kurti,2,42570,10,76626,7392,UPI,Standard,Returned
+ORD1879,2025-04-06,Customer_878,Male,55,Delhi,Delhi,North,Clothing,Kids,Jacket,4,9230,15,31382,4485,COD,Standard,Returned
+ORD1880,2025-04-05,Customer_879,Male,51,Mumbai,Maharashtra,West,Electronics,Headphones,Boat Rockerz,5,31215,15,132664,21862,Credit Card,Express,Cancelled
+ORD1881,2025-04-16,Customer_880,Female,56,Bengaluru,Karnataka,South,Electronics,Mobile,Samsung Galaxy,2,6834,20,10934,1737,Net Banking,Same Day,Cancelled
+ORD1882,2025-11-08,Customer_881,Male,26,Mumbai,Maharashtra,West,Furniture,Table,Study Table,2,36841,15,62630,5411,UPI,Same Day,Shipped
+ORD1883,2025-05-06,Customer_882,Male,55,Kolkata,West Bengal,East,Electronics,Mobile,Samsung Galaxy,5,14473,5,68747,16304,Credit Card,Express,Cancelled
+ORD1884,2025-07-11,Customer_883,Male,22,Mohali,Punjab,North,Clothing,Women,Kurti,4,15459,5,58744,15090,Credit Card,Same Day,Returned
+ORD1885,2025-02-19,Customer_884,Male,60,Delhi,Delhi,North,Electronics,Headphones,Boat Rockerz,4,32838,5,124784,13148,COD,Same Day,Cancelled
+ORD1886,2025-01-29,Customer_885,Male,23,Kolkata,West Bengal,East,Electronics,Mobile,Samsung Galaxy,3,47209,0,141627,24317,COD,Standard,Cancelled
+ORD1887,2025-05-24,Customer_886,Female,36,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,2,14915,20,23864,2181,Debit Card,Same Day,Returned
+ORD1888,2025-07-27,Customer_887,Male,21,Delhi,Delhi,North,Clothing,Kids,Jacket,2,27519,5,52286,10428,Debit Card,Same Day,Returned
+ORD1889,2025-04-19,Customer_888,Female,22,Chandigarh,Chandigarh,North,Clothing,Women,Kurti,4,24464,15,83178,16357,Debit Card,Standard,Returned
+ORD1890,2025-10-24,Customer_889,Male,36,Delhi,Delhi,North,Electronics,Headphones,Boat Rockerz,1,713,20,570,153,Net Banking,Express,Cancelled
+ORD1891,2025-04-14,Customer_890,Female,38,Kolkata,West Bengal,East,Electronics,Headphones,Boat Rockerz,2,17443,10,31397,4766,Debit Card,Express,Shipped
+ORD1892,2025-03-12,Customer_891,Female,56,Kolkata,West Bengal,East,Clothing,Kids,Jacket,3,31930,5,91001,18294,COD,Express,Cancelled
+ORD1893,2025-11-15,Customer_892,Male,35,Mohali,Punjab,North,Clothing,Women,Kurti,1,40807,0,40807,10469,Net Banking,Express,Delivered
+ORD1894,2025-03-27,Customer_893,Male,31,Delhi,Delhi,North,Clothing,Men,T-Shirt,5,22688,20,90752,18547,UPI,Standard,Delivered
+ORD1895,2025-10-16,Customer_894,Male,52,Mohali,Punjab,North,Clothing,Women,Kurti,2,11631,15,19773,5207,Debit Card,Same Day,Cancelled
+ORD1896,2025-12-23,Customer_895,Female,35,Bengaluru,Karnataka,South,Furniture,Table,Study Table,1,24352,0,24352,5383,COD,Express,Returned
+ORD1897,2025-10-22,Customer_896,Female,49,Mumbai,Maharashtra,West,Electronics,Laptop,Dell Inspiron,4,31578,15,107365,9924,Net Banking,Standard,Shipped
+ORD1898,2025-02-24,Customer_897,Male,48,Chandigarh,Chandigarh,North,Clothing,Men,T-Shirt,2,35899,20,57438,14147,Debit Card,Same Day,Delivered
+ORD1899,2025-02-18,Customer_898,Male,37,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,1,22621,15,19228,4980,UPI,Express,Returned
+ORD1900,2025-01-09,Customer_899,Female,52,Chandigarh,Chandigarh,North,Clothing,Kids,Jacket,2,38013,0,76026,19788,Credit Card,Same Day,Returned
+ORD1901,2025-07-10,Customer_900,Male,18,Chandigarh,Chandigarh,North,Furniture,Chair,Office Chair,2,29919,0,59838,10781,COD,Express,Cancelled
+ORD1902,2025-03-24,Customer_901,Male,19,Kolkata,West Bengal,East,Furniture,Sofa,3-Seater Sofa,4,2637,20,8438,1036,Credit Card,Standard,Shipped
+ORD1903,2025-03-12,Customer_902,Female,26,Mohali,Punjab,North,Furniture,Table,Study Table,3,8559,20,20542,5126,UPI,Standard,Shipped
+ORD1904,2025-04-17,Customer_903,Male,28,Bengaluru,Karnataka,South,Electronics,Headphones,Boat Rockerz,3,29238,0,87714,13392,Net Banking,Same Day,Shipped
+ORD1905,2025-12-22,Customer_904,Male,46,Bengaluru,Karnataka,South,Furniture,Sofa,3-Seater Sofa,5,43252,5,205447,34937,Debit Card,Express,Shipped
+ORD1906,2025-08-09,Customer_905,Male,35,Mohali,Punjab,North,Clothing,Men,T-Shirt,3,32056,20,76934,15231,UPI,Standard,Shipped
+ORD1907,2025-12-17,Customer_906,Female,21,Mumbai,Maharashtra,West,Electronics,Mobile,Samsung Galaxy,4,39123,20,125194,16964,UPI,Standard,Cancelled
+ORD1908,2025-03-13,Customer_907,Female,24,Chandigarh,Chandigarh,North,Furniture,Chair,Office Chair,4,19840,10,71424,17442,COD,Express,Cancelled
+ORD1909,2025-03-17,Customer_908,Female,21,Mohali,Punjab,North,Furniture,Chair,Office Chair,3,34599,0,103797,18560,COD,Express,Shipped
+ORD1910,2025-06-01,Customer_909,Male,48,Delhi,Delhi,North,Clothing,Women,Kurti,2,996,0,1992,381,Net Banking,Express,Delivered
+ORD1911,2025-02-27,Customer_910,Female,36,Bengaluru,Karnataka,South,Furniture,Chair,Office Chair,1,21045,10,18941,2959,Net Banking,Express,Shipped
+ORD1912,2025-12-11,Customer_911,Male,42,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,1,18000,10,16200,4206,Credit Card,Express,Cancelled
+ORD1913,2025-12-08,Customer_912,Female,50,Mumbai,Maharashtra,West,Furniture,Sofa,3-Seater Sofa,5,45392,10,204264,19428,UPI,Same Day,Delivered
+ORD1914,2025-11-22,Customer_913,Female,54,Delhi,Delhi,North,Clothing,Women,Kurti,3,38647,15,98550,13850,Credit Card,Same Day,Delivered
+ORD1915,2025-07-12,Customer_914,Male,59,Bengaluru,Karnataka,South,Electronics,Headphones,Boat Rockerz,1,27142,0,27142,5364,COD,Standard,Delivered
+ORD1916,2025-12-15,Customer_915,Female,29,Mumbai,Maharashtra,West,Clothing,Kids,Jacket,4,28651,20,91683,12150,UPI,Standard,Returned
+ORD1917,2025-12-16,Customer_916,Male,19,Mumbai,Maharashtra,West,Electronics,Headphones,Boat Rockerz,4,48359,20,154749,21162,Credit Card,Express,Cancelled
+ORD1918,2025-09-09,Customer_917,Male,51,Mumbai,Maharashtra,West,Furniture,Chair,Office Chair,5,11105,10,49973,7503,Credit Card,Express,Cancelled
+ORD1919,2025-09-26,Customer_918,Female,18,Bengaluru,Karnataka,South,Clothing,Men,T-Shirt,2,38019,10,68434,15813,COD,Express,Shipped
+ORD1920,2025-04-20,Customer_919,Male,49,Mohali,Punjab,North,Clothing,Men,T-Shirt,1,20950,15,17808,2681,Net Banking,Same Day,Delivered
+ORD1921,2025-05-31,Customer_920,Female,32,Chandigarh,Chandigarh,North,Clothing,Kids,Jacket,5,25054,15,106480,25598,COD,Same Day,Cancelled
+ORD1922,2025-09-26,Customer_921,Male,49,Mohali,Punjab,North,Furniture,Chair,Office Chair,4,11371,15,38661,7746,Net Banking,Standard,Cancelled
+ORD1923,2025-01-05,Customer_922,Female,48,Mumbai,Maharashtra,West,Electronics,Headphones,Boat Rockerz,3,30642,20,73541,20207,Credit Card,Same Day,Delivered
+ORD1924,2025-03-30,Customer_923,Male,39,Mumbai,Maharashtra,West,Clothing,Women,Kurti,3,25789,0,77367,18342,COD,Express,Delivered
+ORD1925,2025-10-20,Customer_924,Male,52,Mumbai,Maharashtra,West,Clothing,Women,Kurti,2,45391,20,72626,16896,COD,Express,Delivered
+ORD1926,2025-02-12,Customer_925,Female,38,Kolkata,West Bengal,East,Furniture,Table,Study Table,5,40344,5,191634,26842,Credit Card,Express,Returned
+ORD1927,2025-06-28,Customer_926,Male,45,Mohali,Punjab,North,Electronics,Laptop,Dell Inspiron,5,45837,20,183348,31929,COD,Standard,Cancelled
+ORD1928,2025-06-08,Customer_927,Female,55,Kolkata,West Bengal,East,Clothing,Men,T-Shirt,4,7174,15,24392,3579,Net Banking,Standard,Shipped
+ORD1929,2025-07-29,Customer_928,Male,27,Mohali,Punjab,North,Clothing,Women,Kurti,3,16471,15,42001,5505,UPI,Standard,Cancelled
+ORD1930,2025-11-23,Customer_929,Male,51,Mumbai,Maharashtra,West,Furniture,Sofa,3-Seater Sofa,4,42545,10,153162,18435,Debit Card,Standard,Delivered
+ORD1931,2025-08-30,Customer_930,Male,19,Delhi,Delhi,North,Furniture,Sofa,3-Seater Sofa,1,37330,20,29864,6077,UPI,Same Day,Delivered
+ORD1932,2025-11-07,Customer_931,Male,59,Mumbai,Maharashtra,West,Clothing,Women,Kurti,5,37420,0,187100,19564,Credit Card,Express,Delivered
+ORD1933,2025-07-04,Customer_932,Male,52,Kolkata,West Bengal,East,Electronics,Headphones,Boat Rockerz,3,25838,10,69763,5866,Credit Card,Express,Cancelled
+ORD1934,2025-02-11,Customer_933,Male,40,Mumbai,Maharashtra,West,Furniture,Sofa,3-Seater Sofa,2,11210,15,19057,1823,COD,Same Day,Returned
+ORD1935,2025-05-30,Customer_934,Male,60,Delhi,Delhi,North,Electronics,Laptop,Dell Inspiron,4,42325,20,135440,12755,UPI,Express,Cancelled
+ORD1936,2025-05-03,Customer_935,Male,39,Mumbai,Maharashtra,West,Electronics,Mobile,Samsung Galaxy,4,35496,0,141984,22697,Net Banking,Express,Delivered
+ORD1937,2025-03-20,Customer_936,Male,18,Bengaluru,Karnataka,South,Clothing,Men,T-Shirt,5,27130,20,108520,15087,Debit Card,Express,Delivered
+ORD1938,2025-07-14,Customer_937,Female,30,Bengaluru,Karnataka,South,Furniture,Table,Study Table,1,45743,20,36594,4599,Debit Card,Express,Returned
+ORD1939,2025-07-23,Customer_938,Female,40,Mumbai,Maharashtra,West,Furniture,Chair,Office Chair,2,16077,0,32154,7884,Net Banking,Same Day,Delivered
+ORD1940,2025-11-30,Customer_939,Male,37,Kolkata,West Bengal,East,Furniture,Chair,Office Chair,3,7440,0,22320,3387,Net Banking,Same Day,Delivered
+ORD1941,2025-03-01,Customer_940,Female,52,Kolkata,West Bengal,East,Furniture,Chair,Office Chair,3,4825,10,13028,2934,COD,Standard,Cancelled
+ORD1942,2025-03-25,Customer_941,Female,36,Chandigarh,Chandigarh,North,Furniture,Sofa,3-Seater Sofa,3,32983,15,84107,10155,Debit Card,Express,Delivered
+ORD1943,2025-09-26,Customer_942,Male,48,Delhi,Delhi,North,Furniture,Sofa,3-Seater Sofa,5,23206,10,104427,13263,Debit Card,Standard,Shipped
+ORD1944,2025-02-28,Customer_943,Female,51,Chandigarh,Chandigarh,North,Electronics,Laptop,Dell Inspiron,4,10987,0,43948,8645,Debit Card,Express,Delivered
+ORD1945,2025-07-27,Customer_944,Female,51,Delhi,Delhi,North,Electronics,Headphones,Boat Rockerz,3,17600,0,52800,6727,Net Banking,Express,Shipped
+ORD1946,2025-01-30,Customer_945,Male,26,Bengaluru,Karnataka,South,Furniture,Chair,Office Chair,1,15382,10,13844,2942,Credit Card,Same Day,Shipped
+ORD1947,2025-06-26,Customer_946,Female,36,Chandigarh,Chandigarh,North,Electronics,Laptop,Dell Inspiron,1,12478,5,11854,1279,Credit Card,Same Day,Shipped
+ORD1948,2025-03-05,Customer_947,Male,40,Delhi,Delhi,North,Furniture,Chair,Office Chair,5,47759,20,191036,40202,Net Banking,Same Day,Returned
+ORD1949,2025-10-24,Customer_948,Male,23,Mohali,Punjab,North,Furniture,Sofa,3-Seater Sofa,3,49485,5,141032,19748,UPI,Standard,Delivered
+ORD1950,2025-11-12,Customer_949,Female,43,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,5,10734,5,50987,6555,Net Banking,Standard,Delivered
+ORD1951,2025-04-20,Customer_950,Male,38,Kolkata,West Bengal,East,Furniture,Table,Study Table,4,41786,0,167144,16585,UPI,Standard,Delivered
+ORD1952,2025-02-19,Customer_951,Male,30,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,2,9640,20,15424,1433,Credit Card,Standard,Delivered
+ORD1953,2025-02-12,Customer_952,Female,25,Kolkata,West Bengal,East,Clothing,Kids,Jacket,5,11366,15,48306,10006,Credit Card,Express,Delivered
+ORD1954,2025-03-06,Customer_953,Female,47,Bengaluru,Karnataka,South,Furniture,Table,Study Table,4,20241,0,80964,17346,COD,Same Day,Cancelled
+ORD1955,2025-11-23,Customer_954,Male,56,Bengaluru,Karnataka,South,Electronics,Mobile,Samsung Galaxy,5,2556,10,11502,2618,Net Banking,Standard,Delivered
+ORD1956,2025-07-01,Customer_955,Male,50,Kolkata,West Bengal,East,Clothing,Women,Kurti,3,30971,15,78976,19140,UPI,Standard,Delivered
+ORD1957,2025-06-28,Customer_956,Female,39,Mumbai,Maharashtra,West,Clothing,Men,T-Shirt,4,20812,0,83248,9325,Credit Card,Same Day,Cancelled
+ORD1958,2025-09-18,Customer_957,Male,28,Chandigarh,Chandigarh,North,Furniture,Table,Study Table,1,46508,10,41857,5948,Credit Card,Express,Delivered
+ORD1959,2025-09-10,Customer_958,Female,20,Chandigarh,Chandigarh,North,Furniture,Sofa,3-Seater Sofa,1,17586,5,16707,4226,COD,Standard,Shipped
+ORD1960,2025-03-30,Customer_959,Male,42,Mumbai,Maharashtra,West,Electronics,Laptop,Dell Inspiron,4,43041,5,163556,15935,Credit Card,Express,Shipped
+ORD1961,2025-04-29,Customer_960,Female,45,Delhi,Delhi,North,Furniture,Table,Study Table,3,24196,10,65329,17859,UPI,Standard,Cancelled
+ORD1962,2025-07-23,Customer_961,Male,53,Mohali,Punjab,North,Electronics,Headphones,Boat Rockerz,5,11371,10,51170,13641,COD,Standard,Cancelled
+ORD1963,2025-03-18,Customer_962,Male,19,Bengaluru,Karnataka,South,Electronics,Laptop,Dell Inspiron,3,38484,0,115452,11646,UPI,Standard,Shipped
+ORD1964,2025-09-23,Customer_963,Male,45,Bengaluru,Karnataka,South,Clothing,Men,T-Shirt,4,37167,20,118934,15321,UPI,Same Day,Shipped
+ORD1965,2025-12-09,Customer_964,Female,43,Mumbai,Maharashtra,West,Electronics,Mobile,Samsung Galaxy,4,23710,10,85356,22756,UPI,Standard,Cancelled
+ORD1966,2025-10-17,Customer_965,Female,25,Mumbai,Maharashtra,West,Furniture,Sofa,3-Seater Sofa,3,15724,15,40096,6059,COD,Express,Delivered
+ORD1967,2025-08-06,Customer_966,Male,32,Mohali,Punjab,North,Furniture,Sofa,3-Seater Sofa,3,9701,5,27648,5486,COD,Standard,Shipped
+ORD1968,2025-09-12,Customer_967,Female,46,Mumbai,Maharashtra,West,Clothing,Women,Kurti,5,33048,20,132192,14725,Debit Card,Same Day,Shipped
+ORD1969,2025-06-27,Customer_968,Male,28,Kolkata,West Bengal,East,Furniture,Sofa,3-Seater Sofa,5,35553,20,142212,37406,Debit Card,Same Day,Cancelled
+ORD1970,2025-12-23,Customer_969,Male,45,Mohali,Punjab,North,Clothing,Kids,Jacket,4,27588,5,104834,20416,UPI,Standard,Shipped
+ORD1971,2025-01-28,Customer_970,Female,44,Mohali,Punjab,North,Furniture,Sofa,3-Seater Sofa,1,49513,10,44562,3833,Debit Card,Express,Delivered
+ORD1972,2025-05-09,Customer_971,Female,39,Bengaluru,Karnataka,South,Furniture,Table,Study Table,4,18137,15,61666,8395,Debit Card,Express,Returned
+ORD1973,2025-04-14,Customer_972,Male,46,Bengaluru,Karnataka,South,Electronics,Mobile,Samsung Galaxy,1,16045,15,13638,1493,Credit Card,Standard,Delivered
+ORD1974,2025-10-31,Customer_973,Female,52,Delhi,Delhi,North,Clothing,Men,T-Shirt,5,14394,5,68372,11625,Debit Card,Standard,Delivered
+ORD1975,2025-12-22,Customer_974,Female,36,Chandigarh,Chandigarh,North,Clothing,Women,Kurti,5,37709,0,188545,37302,Credit Card,Same Day,Returned
+ORD1976,2025-05-12,Customer_975,Male,38,Delhi,Delhi,North,Electronics,Laptop,Dell Inspiron,2,8525,5,16198,1476,Debit Card,Express,Returned
+ORD1977,2025-09-28,Customer_976,Male,52,Delhi,Delhi,North,Electronics,Laptop,Dell Inspiron,3,31897,10,86122,22385,Debit Card,Same Day,Cancelled
+ORD1978,2025-03-05,Customer_977,Female,35,Kolkata,West Bengal,East,Furniture,Sofa,3-Seater Sofa,3,19710,0,59130,11992,Credit Card,Same Day,Returned
+ORD1979,2025-12-04,Customer_978,Male,31,Mohali,Punjab,North,Electronics,Mobile,Samsung Galaxy,3,12023,20,28855,6253,Debit Card,Same Day,Returned
+ORD1980,2025-12-11,Customer_979,Male,22,Delhi,Delhi,North,Furniture,Table,Study Table,2,11490,20,18384,4347,Debit Card,Express,Delivered
+ORD1981,2025-05-08,Customer_980,Female,56,Mumbai,Maharashtra,West,Clothing,Women,Kurti,2,48515,5,92179,17326,Net Banking,Express,Delivered
+ORD1982,2025-03-08,Customer_981,Male,41,Delhi,Delhi,North,Clothing,Kids,Jacket,1,45308,0,45308,4637,Debit Card,Standard,Returned
+ORD1983,2025-10-28,Customer_982,Female,44,Mumbai,Maharashtra,West,Electronics,Headphones,Boat Rockerz,4,14566,20,46611,9238,Credit Card,Standard,Cancelled
+ORD1984,2025-01-14,Customer_983,Female,28,Mumbai,Maharashtra,West,Electronics,Mobile,Samsung Galaxy,4,30098,0,120392,10560,Debit Card,Same Day,Cancelled
+ORD1985,2025-12-06,Customer_984,Female,28,Mohali,Punjab,North,Clothing,Men,T-Shirt,3,39817,15,101533,10901,Net Banking,Express,Cancelled
+ORD1986,2025-01-26,Customer_985,Female,18,Mumbai,Maharashtra,West,Electronics,Headphones,Boat Rockerz,3,20862,0,62586,13904,Credit Card,Standard,Shipped
+ORD1987,2025-05-17,Customer_986,Female,20,Bengaluru,Karnataka,South,Electronics,Mobile,Samsung Galaxy,5,46448,10,209016,22344,COD,Same Day,Returned
+ORD1988,2025-08-08,Customer_987,Female,32,Delhi,Delhi,North,Electronics,Mobile,Samsung Galaxy,4,24373,15,82868,19927,Debit Card,Standard,Cancelled
+ORD1989,2025-03-13,Customer_988,Female,48,Chandigarh,Chandigarh,North,Clothing,Kids,Jacket,5,4502,20,18008,3691,Net Banking,Standard,Delivered
+ORD1990,2025-09-22,Customer_989,Female,36,Mumbai,Maharashtra,West,Clothing,Women,Kurti,3,16367,5,46646,9440,UPI,Standard,Returned
+ORD1991,2025-12-09,Customer_990,Male,36,Mohali,Punjab,North,Furniture,Chair,Office Chair,1,38788,10,34909,7129,Net Banking,Express,Delivered
+ORD1992,2025-03-04,Customer_991,Female,39,Delhi,Delhi,North,Electronics,Laptop,Dell Inspiron,3,42402,5,120846,22046,UPI,Express,Cancelled
+ORD1993,2025-04-11,Customer_992,Female,19,Kolkata,West Bengal,East,Electronics,Headphones,Boat Rockerz,5,2049,20,8196,1866,Net Banking,Standard,Shipped
+ORD1994,2025-05-23,Customer_993,Female,55,Chandigarh,Chandigarh,North,Clothing,Kids,Jacket,5,31347,20,125388,24745,Debit Card,Express,Delivered
+ORD1995,2025-09-18,Customer_994,Male,45,Kolkata,West Bengal,East,Electronics,Headphones,Boat Rockerz,5,17187,20,68748,11180,UPI,Same Day,Shipped
+ORD1996,2025-03-28,Customer_995,Female,53,Bengaluru,Karnataka,South,Furniture,Table,Study Table,3,47390,10,127953,16662,UPI,Standard,Cancelled
+ORD1997,2025-06-23,Customer_996,Female,52,Bengaluru,Karnataka,South,Furniture,Sofa,3-Seater Sofa,2,19524,5,37096,6419,UPI,Same Day,Delivered
+ORD1998,2025-10-17,Customer_997,Female,31,Mohali,Punjab,North,Furniture,Chair,Office Chair,4,24730,20,79136,6723,UPI,Express,Returned
+ORD1999,2025-09-02,Customer_998,Male,25,Bengaluru,Karnataka,South,Clothing,Women,Kurti,5,21610,10,97245,26518,Debit Card,Same Day,Shipped
+ORD2000,2025-05-08,Customer_999,Female,55,Delhi,Delhi,North,Furniture,Sofa,3-Seater Sofa,1,33628,20,26902,6816,UPI,Same Day,Returned
+ORD2001,2025-12-28,Customer_1000,Female,22,Delhi,Delhi,North,Furniture,Sofa,3-Seater Sofa,2,37773,5,71769,17792,UPI,Express,Returned
